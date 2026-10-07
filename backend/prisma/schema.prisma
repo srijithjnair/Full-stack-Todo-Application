@@ -1,0 +1,74 @@
+generator client {
+  provider = "prisma-client-js"
+  // Include the Debian OpenSSL engine used by the backend container.
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url  	    = env("DATABASE_URL")
+}
+
+model User {
+  id              String          @id @default(uuid())
+  email           String          @unique
+  password        String? //nullable
+  tasks           Task[]
+  refreshTokens   RefreshToken[]
+  linkedAccounts  LinkedAccount[] // 1:n relationship for multiple sso provider
+  createdAt       DateTime        @default(now())
+}
+
+//external-identity
+model LinkedAccount {
+  id                  String    @id @default(uuid())
+  userId              String
+  provider            String
+  providerAccountId   String
+  user                User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt           DateTime  @default(now())
+
+  //ensure an ext-id is only mapped once
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+// tasks
+model Task {
+  id        String      @id @default(uuid())//primary and autoomatically create an unique id for any tasks added to an user.
+  title     String
+  date      DateTime
+  priority  Priority    @default(Normal)
+  completed Boolean     @default(false)
+  userId    String
+  user      User        @relation(fields: [userId], references: [id])//means the userId here is foreign key from User.id
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+
+  @@index([userId])//creates an index for user, which we call constantly.
+}
+
+enum Priority {
+  Low
+  Normal
+  High
+}
+
+
+//auth
+model RefreshToken {
+  id          String    @id @default(uuid())
+  sessionId   String    @default(dbgenerated("gen_random_uuid()::text"))//ties a rotation chain to a specific device/ login session
+  authMethod  String
+  tokenHash   String    @unique // doesn't save the raw refreshToken
+  userId      String
+  user        User      @relation(fields: [userId], references: [id])
+  revokedAt   DateTime?
+  replacedBy  String?
+  expiresAt   DateTime
+  createdAt   DateTime  @default(now())
+
+  @@index([userId])
+  @@index([sessionId])
+}
+

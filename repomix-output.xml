@@ -1,0 +1,3190 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+backend/
+  .github/
+    workflows.ci.yml
+  prisma/
+    migrations/
+      20260914045852_init/
+        migration.sql
+      20260920042134_make_password_optional/
+        migration.sql
+      20260920061422_add_sso_and_sessions/
+        migration.sql
+      20260921130643_add_auth_method_to_refresh_tokens/
+        migration.sql
+      20260921131214_sso_impl/
+        migration.sql
+      migration_lock.toml
+    schema.prisma
+  src/
+    auth/
+      dto/
+        login.dto.ts
+        register.dto.ts
+      auth.controller.spec.ts
+      auth.controller.ts
+      auth.module.ts
+      auth.service.spec.ts
+      auth.service.ts
+      csrf.guard.ts
+      google-auth.guard.ts
+      google.strategy.ts
+      jwt-auth.guard.ts
+      jwt.strategy.ts
+    common/
+      filters/
+        all-exceptions/
+          all-exceptions.filter.spec.ts
+          all-exceptions.filter.ts
+      logger/
+        my-logger.service.spec.ts
+        my-logger.service.ts
+    database/
+      database.module.ts
+      database.service.spec.ts
+      database.service.ts
+    health/
+      health.controller.ts
+    tasks/
+      dto/
+        create-task.dto.ts
+        update-task.dto.ts
+      tasks.controller.spec.ts
+      tasks.controller.ts
+      tasks.module.ts
+      tasks.service.spec.ts
+      tasks.service.ts
+    app.module.ts
+    main.ts
+  .dockerignore
+  .env.docker-local
+  .gitignore
+  Dockerfile
+  package.json
+  tsconfig.json
+frontend/
+  app/
+    auth/
+      callback/
+        page.tsx
+    login/
+      page.tsx
+    signup/
+      page.tsx
+    tasks/
+      completed/
+        page.tsx
+      form/
+        page.tsx
+      layout.tsx
+      page.tsx
+    error.tsx
+    favicon.ico
+    globals.css
+    layout.tsx
+    loading.tsx
+    page.tsx
+  components/
+    CompletedTasks.tsx
+    Nav.tsx
+    OngoingTask.tsx
+    TaskForm.tsx
+  lib/
+    api.ts
+    auth.ts
+    config.ts
+  public/
+    file.svg
+    globe.svg
+    next.svg
+    vercel.svg
+    window.svg
+  types/
+    tasks.ts
+  .dockerignore
+  .gitignore
+  Dockerfile
+  eslint.config.mjs
+  next.config.ts
+  package.json
+  postcss.config.mjs
+  README.md
+  tsconfig.json
+docker-compose.yml
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="backend/.github/workflows.ci.yml">
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20', cache: 'npm', cache-dependency-path: backend/package-lock.json }
+      - run: npm ci
+        working-directory: backend
+      - run: npx prisma generate
+        working-directory: backend
+      - run: npm run build
+        working-directory: backend
+      - run: npm audit --audit-level=high
+        working-directory: backend
+</file>
+
+<file path="backend/prisma/migrations/20260914045852_init/migration.sql">
+-- CreateEnum
+CREATE TYPE "Priority" AS ENUM ('Low', 'Normal', 'High');
+
+-- CreateTable
+CREATE TABLE "Task" (
+    "id" TEXT NOT NULL,
+    "title" TEXT NOT NULL,
+    "date" TIMESTAMP(3) NOT NULL,
+    "priority" "Priority" NOT NULL DEFAULT 'Normal',
+    "completed" BOOLEAN NOT NULL DEFAULT false,
+    "userId" TEXT NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updatedAt" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "Task_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "User" (
+    "id" TEXT NOT NULL,
+    "email" TEXT NOT NULL,
+    "password" TEXT NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT "User_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateTable
+CREATE TABLE "RefreshToken" (
+    "id" TEXT NOT NULL,
+    "tokenHash" TEXT NOT NULL,
+    "userId" TEXT NOT NULL,
+    "revokedAt" TIMESTAMP(3),
+    "replacedBy" TEXT,
+    "expiresAt" TIMESTAMP(3) NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "RefreshToken_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateIndex
+CREATE INDEX "Task_userId_idx" ON "Task"("userId");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "User_email_key" ON "User"("email");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "RefreshToken_tokenHash_key" ON "RefreshToken"("tokenHash");
+
+-- CreateIndex
+CREATE INDEX "RefreshToken_userId_idx" ON "RefreshToken"("userId");
+
+-- AddForeignKey
+ALTER TABLE "Task" ADD CONSTRAINT "Task_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+
+-- AddForeignKey
+ALTER TABLE "RefreshToken" ADD CONSTRAINT "RefreshToken_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+</file>
+
+<file path="backend/prisma/migrations/20260920042134_make_password_optional/migration.sql">
+-- AlterTable
+ALTER TABLE "RefreshToken" ALTER COLUMN "createdAt" SET DEFAULT CURRENT_TIMESTAMP;
+
+-- AlterTable
+ALTER TABLE "User" ALTER COLUMN "password" DROP NOT NULL;
+</file>
+
+<file path="backend/prisma/migrations/20260920061422_add_sso_and_sessions/migration.sql">
+-- AlterTable
+ALTER TABLE "RefreshToken" ADD COLUMN     "sessionId" TEXT NOT NULL DEFAULT gen_random_uuid()::text;
+
+-- CreateTable
+CREATE TABLE "LinkedAccount" (
+    "id" TEXT NOT NULL,
+    "userId" TEXT NOT NULL,
+    "provider" TEXT NOT NULL,
+    "providerAccountId" TEXT NOT NULL,
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT "LinkedAccount_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateIndex
+CREATE INDEX "LinkedAccount_userId_idx" ON "LinkedAccount"("userId");
+
+-- CreateIndex
+CREATE UNIQUE INDEX "LinkedAccount_provider_providerAccountId_key" ON "LinkedAccount"("provider", "providerAccountId");
+
+-- CreateIndex
+CREATE INDEX "RefreshToken_sessionId_idx" ON "RefreshToken"("sessionId");
+
+-- AddForeignKey
+ALTER TABLE "LinkedAccount" ADD CONSTRAINT "LinkedAccount_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User"("id") ON DELETE CASCADE ON UPDATE CASCADE;
+</file>
+
+<file path="backend/prisma/migrations/20260921130643_add_auth_method_to_refresh_tokens/migration.sql">
+-- Add the new column as nullable temporarily.
+ALTER TABLE "RefreshToken"
+ADD COLUMN "authMethod" TEXT;
+
+-- Existing refresh-token rows cannot be reliably classified as
+-- local or Google sessions because authMethod was not stored before.
+-- Invalidate them so clients must authenticate again.
+DELETE FROM "RefreshToken";
+
+-- From this point onward every refresh-token row must have
+-- an authentication method.
+ALTER TABLE "RefreshToken"
+ALTER COLUMN "authMethod" SET NOT NULL;
+</file>
+
+<file path="backend/prisma/migrations/20260921131214_sso_impl/migration.sql">
+-- AlterTable
+ALTER TABLE "RefreshToken" ALTER COLUMN "sessionId" SET DEFAULT gen_random_uuid()::text;
+</file>
+
+<file path="backend/prisma/migrations/migration_lock.toml">
+# Please do not edit this file manually
+# It should be added in your version-control system (i.e. Git)
+provider = "postgresql"
+</file>
+
+<file path="backend/prisma/schema.prisma">
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url  	    = env("DATABASE_URL")
+}
+
+model User {
+  id              String          @id @default(uuid())
+  email           String          @unique
+  password        String? //nullable
+  tasks           Task[]
+  refreshTokens   RefreshToken[]
+  linkedAccounts  LinkedAccount[] // 1:n relationship for multiple sso provider
+  createdAt       DateTime        @default(now())
+}
+
+//external-identity
+model LinkedAccount {
+  id                  String    @id @default(uuid())
+  userId              String
+  provider            String
+  providerAccountId   String
+  user                User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt           DateTime  @default(now())
+
+  //ensure an ext-id is only mapped once
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+// tasks
+model Task {
+  id        String      @id @default(uuid())//primary and autoomatically create an unique id for any tasks added to an user.
+  title     String
+  date      DateTime
+  priority  Priority    @default(Normal)
+  completed Boolean     @default(false)
+  userId    String
+  user      User        @relation(fields: [userId], references: [id])//means the userId here is foreign key from User.id
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+
+  @@index([userId])//creates an index for user, which we call constantly.
+}
+
+enum Priority {
+  Low
+  Normal
+  High
+}
+
+
+//auth
+model RefreshToken {
+  id          String    @id @default(uuid())
+  sessionId   String    @default(dbgenerated("gen_random_uuid()::text"))//ties a rotation chain to a specific device/ login session
+  authMethod  String
+  tokenHash   String    @unique // doesn't save the raw refreshToken
+  userId      String
+  user        User      @relation(fields: [userId], references: [id])
+  revokedAt   DateTime?
+  replacedBy  String?
+  expiresAt   DateTime
+  createdAt   DateTime  @default(now())
+
+  @@index([userId])
+  @@index([sessionId])
+}
+</file>
+
+<file path="backend/src/auth/dto/login.dto.ts">
+import { IsEmail, IsString } from 'class-validator';
+
+export class LoginDto {
+  @IsEmail()
+  email!: string;
+
+  @IsString()
+  password!: string;
+}
+</file>
+
+<file path="backend/src/auth/dto/register.dto.ts">
+import { IsEmail, IsString, MinLength } from 'class-validator';
+
+export class RegisterDto {
+  @IsEmail()
+  email!: string;
+
+  @IsString()
+  @MinLength(6)
+  password!: string;
+}
+</file>
+
+<file path="backend/src/auth/auth.controller.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { AuthController } from './auth.controller';
+
+describe('AuthController', () => {
+  let controller: AuthController;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      controllers: [AuthController],
+    }).compile();
+
+    controller = module.get<AuthController>(AuthController);
+  });
+
+  it('should be defined', () => {
+    expect(controller).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/auth/auth.controller.ts">
+import { Body, Controller, Get, Post, Req, Res, UseGuards } from '@nestjs/common';
+import { Request, Response } from 'express';
+import { AuthService } from './auth.service';
+import { CsrfGuard } from './csrf.guard';
+import { GoogleAuthGuard } from './google-auth.guard';
+import { RegisterDto } from './dto/register.dto';
+import { LoginDto } from './dto/login.dto';
+
+const COOKIE_OPTS = {
+  httpOnly: true, //only server
+  secure: process.env.NODE_ENV === 'production', //process.env.NODE_ENV === 'production', //https
+  sameSite: 'lax' as const, //'lax' allows cookies to be sent on top-level IdP redirects
+  path: '/api/auth',//changed the path from refresh, but now all 4 ep can access
+  maxAge: 7*24*60*60*1000,
+};
+
+const LEGACY_REFRESH_COOKIE_PATH = '/api/auth/refresh';
+
+function setRefreshCookie(res: Response, refreshToken: string) {
+  // Remove tokens issued before the cookie path was widened to /api/auth.
+  res.clearCookie('refresh_token', { path: LEGACY_REFRESH_COOKIE_PATH });
+  res.cookie('refresh_token', refreshToken, COOKIE_OPTS);
+}
+
+@Controller('auth')
+export class AuthController {
+  constructor(private auth: AuthService) {}
+
+  @Get('google')
+  @UseGuards(GoogleAuthGuard)
+  async googleAuth(){}                                                                                      
+
+  @Get('google/callback')
+  @UseGuards(GoogleAuthGuard)
+  async googleAuthRedirect(@Req() req:Request, @Res() res: Response) {
+    const user = req.user as { id: string };
+    const frontendOrigin = process.env.FRONTEND_ORIGIN;
+
+    //issue
+    const { refreshToken } = await this.auth.generateTokens(user.id, 'google');
+
+    //attach
+    setRefreshCookie(res, refreshToken);
+
+    //redirect
+    return res.redirect(`${frontendOrigin}/auth/callback`);
+  }
+
+  @Post('register')
+  async register(
+    @Body() Dto: RegisterDto, 
+    @Res({ passthrough: true }) res: Response
+  ) {
+    const {accessToken, refreshToken} = await this.auth.register(Dto.email,Dto.password);
+    
+    setRefreshCookie(res, refreshToken);
+    return { accessToken };
+  }
+
+  @Post('login')
+  async login(
+    @Body() Dto: LoginDto, 
+    @Res({ passthrough: true}) res: Response
+  ) {
+    const user = await this.auth.validateCredentials(Dto.email, Dto.password);
+    const { accessToken, refreshToken } = await this.auth.generateTokens(user.id, 'local');
+    setRefreshCookie(res, refreshToken);
+    return { accessToken };
+  }
+
+  @UseGuards(CsrfGuard)
+  @Post('refresh')
+  async refresh(@Req() req: Request, @Res({ passthrough: true}) res: Response) {
+    const { accessToken, refreshToken } = await this.auth.rotateRefreshToken(req.cookies?.refresh_token);
+    setRefreshCookie(res, refreshToken);
+    return { accessToken };
+  }
+
+  @UseGuards(CsrfGuard)
+  @Post('logout')
+  async logout(@Req() req: Request, @Res({ passthrough: true}) res: Response){
+    await this.auth.revokeRefreshToken(req.cookies?.refresh_token);
+    res.clearCookie('refresh_token', { path: COOKIE_OPTS.path });
+    res.clearCookie('refresh_token', { path: LEGACY_REFRESH_COOKIE_PATH });
+    return { ok: true};
+  }
+}
+</file>
+
+<file path="backend/src/auth/auth.module.ts">
+import { Module } from '@nestjs/common';
+import { PassportModule } from '@nestjs/passport';
+import { JwtModule } from '@nestjs/jwt';
+import { AuthService } from './auth.service';
+import { AuthController } from './auth.controller';
+import { JwtStrategy } from './jwt.strategy';
+import { GoogleStrategy } from './google.strategy';
+import { DatabaseModule } from '../database/database.module';
+
+@Module({
+  imports: [
+    DatabaseModule,
+    PassportModule.register({ defaultStrategy: 'jwt' }),
+    JwtModule.register({
+      secret: process.env.JWT_SECRET!,
+      signOptions: { 
+        expiresIn: '15m',
+        issuer: process.env.JWT_ISSUER!,
+        audience: process.env.JWT_AUDIENCE!,
+      },
+    }),
+  ],
+  providers: [AuthService, JwtStrategy, GoogleStrategy],
+  controllers: [AuthController],
+  exports: [JwtModule, PassportModule],
+})
+export class AuthModule {}
+</file>
+
+<file path="backend/src/auth/auth.service.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { AuthService } from './auth.service';
+
+describe('AuthService', () => {
+  let service: AuthService;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      providers: [AuthService],
+    }).compile();
+
+    service = module.get<AuthService>(AuthService);
+  });
+
+  it('should be defined', () => {
+    expect(service).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/auth/auth.service.ts">
+import { Injectable, UnauthorizedException } from '@nestjs/common';
+import { JwtService } from '@nestjs/jwt';
+import * as crypto from 'crypto';
+// bcrypt does not provide TypeScript declarations in this project.
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const bcrypt = require('bcrypt');
+import { Prisma } from '@prisma/client';
+import { DatabaseService } from '../database/database.service';
+
+const REFRESH_TTL = 7 * 24 * 60 * 60 * 1000;
+
+type DbClient = Prisma.TransactionClient | DatabaseService;
+
+@Injectable()
+export class AuthService {
+  constructor( private readonly db: DatabaseService, private readonly jwt: JwtService) {}
+
+  //local auth
+  async register(email: string, password: string) {
+    const passwordHash = await bcrypt.hash(password, 10);
+
+    const user = await this.db.user.create({
+      data: {
+        email,
+        password: passwordHash,
+      },
+    });
+
+    return this.generateTokens(user.id, 'local');
+  }
+
+  async validateCredentials(email: string, password: string) {
+    const user = await this.db.user.findUnique({
+      where: { email },
+    });
+
+    // Local-password authentication is not available for SSO-only users.
+    const passwordHash = user?.password;
+
+    if (
+      !user ||
+      !passwordHash ||
+      !(await bcrypt.compare(password, passwordHash))
+    ) {
+      throw new UnauthorizedException('Invalid email or password');
+    }
+
+    return user;
+  }
+
+  //token gen
+  async generateTokens(
+    userId: string,
+    authMethod: string = 'local',
+    existingSessionId?: string,
+    client: DbClient = this.db,
+  ) {
+    const sessionId = existingSessionId ?? crypto.randomUUID();
+
+    const accessToken = this.jwt.sign({
+      sub: userId,
+      amr: [authMethod],
+      sid: sessionId,
+    });
+
+    const { raw } = await this.issueRefreshRow(
+      client,
+      userId,
+      sessionId,
+      authMethod,
+    );
+
+    return {
+      accessToken,
+      refreshToken: raw,
+    };
+  }
+
+  private async issueRefreshRow(
+    client: DbClient,
+    userId: string,
+    sessionId: string,
+    authMethod: string,
+  ): Promise<{ id: string; raw: string }> {
+    const raw = crypto.randomBytes(64).toString('hex');
+
+    const tokenHash = crypto
+      .createHash('sha256')
+      .update(raw)
+      .digest('hex');
+
+    const row = await client.refreshToken.create({
+      data: {
+        tokenHash,
+        userId,
+        sessionId,
+        authMethod,
+        expiresAt: new Date(Date.now() + REFRESH_TTL),
+        createdAt: new Date(),
+      },
+    });
+
+    return {
+      id: row.id,
+      raw,
+    };
+  }
+
+  //sso acc-linking
+  async validateAndLinkSSOUser( email: string, provider: string, providerAccountId: string) {
+    return this.db.$transaction(async (tx) => {
+      /*
+       * First check whether this exact external identity is already linked.
+       *
+       * Example:
+       *                                                                                                                                                                              5bf
+       *   google + 123456789
+       *         ↓
+       *      User A
+       */
+      const existingLink = await tx.linkedAccount.findUnique({
+        where: {
+          provider_providerAccountId: {
+            provider,
+            providerAccountId,
+          },
+        },
+        include: {
+          user: true,
+        },
+      });
+
+      if (existingLink) {
+        return existingLink.user;
+      }
+
+      /*
+       * If the user already exists with the same email, link the
+       * external identity to that existing application user.
+       *
+       * For Google, this assumes Google has asserted the email as
+       * verified before this method is called.
+       *
+       * If no user exists, create an SSO-only user with password = null.
+       */
+      const user = await tx.user.upsert({
+        where: {
+          email,
+        },
+        update: {},
+        create: {
+          email,
+        },
+      });
+
+      /*
+       * Create the provider identity mapping.
+       *
+       * The database unique constraint on
+       * (provider, providerAccountId) guarantees that one external
+       * identity can belong to only one application user.
+       */
+      await tx.linkedAccount.create({
+        data: {
+          userId: user.id,
+          provider,
+          providerAccountId,
+        },
+      });
+
+      return user;
+    });
+  }
+
+  //rotate reftok
+  async rotateRefreshToken(rawRefresh?: string) {
+    if (!rawRefresh) {
+      throw new UnauthorizedException('No refresh token provided');
+    }
+
+    const tokenHash = crypto
+      .createHash('sha256')
+      .update(rawRefresh)
+      .digest('hex');
+
+    /*
+     * This lookup identifies the refresh-token row.
+     *
+     * The actual security decision is made by the atomic update
+     * inside the transaction below.
+     */
+    const record = await this.db.refreshToken.findUnique({
+      where: { tokenHash },
+    });
+
+    if (!record || record.expiresAt <= new Date()) {
+      throw new UnauthorizedException();
+    }
+
+    const result = await this.db.$transaction(async (tx) => {
+      const now = new Date();
+
+      /*
+       * Atomically consume the refresh token.
+       *
+       * Only the request that changes revokedAt from NULL to a timestamp
+       * is allowed to continue.
+       */
+      const consumed = await tx.refreshToken.updateMany({
+        where: {
+          id: record.id,
+          revokedAt: null,
+          expiresAt: { gt: now },
+        },
+        data: {
+          revokedAt: now,
+        },
+      });
+
+      if (consumed.count !== 1) {
+        /*
+         * The token was already consumed/revoked.
+         *
+         * Do not throw here because throwing would roll back this
+         * transaction, including any revocations performed here.
+         *
+         * Instead, return a marker and revoke the session after the
+         * transaction commits.
+         */
+        return {
+          reuseDetected: true as const,
+          sessionId: record.sessionId,
+        };
+      }
+
+      const user = await tx.user.findUnique({
+        where: {
+          id: record.userId,
+        },
+      });
+
+      if (!user) {
+        throw new UnauthorizedException();
+      }
+
+      /*
+       * Your current schema does not persist authMethod on RefreshToken.
+       *
+       * Therefore we preserve the current behavior of deriving it from
+       * the user's linked SSO account, falling back to local.
+       *
+       * A future Session/authMethod field would be a cleaner permanent
+       * source of truth when a user can have both local + SSO logins.
+       */
+      // const linkedAccount = await tx.linkedAccount.findFirst({
+      //   where: {
+      //     userId: user.id,
+      //   },
+      //   select: {
+      //     provider: true,
+      //   },
+      // });
+
+      const authMethod = record.authMethod;
+
+      const accessToken = this.jwt.sign({
+        sub: user.id,
+        amr: [authMethod],
+        sid: record.sessionId,
+      });
+
+      /*
+       * Create the successor INSIDE the same transaction.
+       */
+      const successor = await this.issueRefreshRow(
+        tx,
+        user.id,
+        record.sessionId,
+        record.authMethod,
+      );
+
+      /*
+       * Link:
+       *
+       * old refresh token
+       *        ↓
+       *   replacedBy
+       *        ↓
+       * successor.id
+       */
+      await tx.refreshToken.update({
+        where: {
+          id: record.id,
+        },
+        data: {
+          replacedBy: successor.id,
+        },
+      });
+
+      return {
+        reuseDetected: false as const,
+        accessToken,
+        refreshToken: successor.raw,
+      };
+    });
+
+    /*
+     * Reuse detection happens after the transaction has completed.
+     * Therefore this revocation is NOT rolled back by the exception.
+     */
+    if (result.reuseDetected) {
+      await this.db.refreshToken.updateMany({
+        where: {
+          sessionId: result.sessionId,
+          revokedAt: null,
+        },
+        data: {
+          revokedAt: new Date(),
+        },
+      });
+
+      throw new UnauthorizedException('Token reuse detected');
+    }
+
+    return {
+      accessToken: result.accessToken,
+      refreshToken: result.refreshToken,
+    };
+  }
+
+  //logout
+  async revokeRefreshToken(rawRefresh: string | undefined) {
+    if (!rawRefresh) {
+      return;
+    }
+
+    const tokenHash = crypto
+      .createHash('sha256')
+      .update(rawRefresh)
+      .digest('hex');
+
+    const record = await this.db.refreshToken.findUnique({
+      where: {
+        tokenHash,
+      },
+    });
+
+    if (!record) {
+      throw new UnauthorizedException('Refresh token not found');
+    }
+
+    if (record.expiresAt <= new Date()){
+      throw new UnauthorizedException('Refresh Token expired');
+    }
+
+    /*
+     * Revoke the entire refresh-token chain for this login session.
+     */
+    await this.db.refreshToken.updateMany({
+      where: {
+        sessionId: record.sessionId,
+      },
+      data: {
+        revokedAt: new Date(),
+      },
+    });
+  }
+}
+</file>
+
+<file path="backend/src/auth/csrf.guard.ts">
+import { CanActivate, ExecutionContext, ForbiddenException, Injectable } from '@nestjs/common';
+import { Request } from 'express';
+
+@Injectable()
+export class CsrfGuard implements CanActivate {
+  canActivate(context: ExecutionContext): boolean {
+
+    const request = context.switchToHttp().getRequest<Request>();
+    
+    const allowedOrigin = process.env.FRONTEND_ORIGIN?.replace(/\/$/, '');
+    const origin = request.headers.origin?.replace(/\/$/, '');
+
+    
+    if (!allowedOrigin) {
+      throw new Error('FRONTEND_ORIGIN is not configured');
+    }
+
+    // Only enforce strict origin matching if the Origin header is actually present.
+    if (!origin){
+      throw new ForbiddenException('Missing origin.');
+    }
+      
+    if(origin !== allowedOrigin) {
+      throw new ForbiddenException(`Invalid request origin: ${origin}`);
+    }
+
+    return true;
+  }
+}
+</file>
+
+<file path="backend/src/auth/google-auth.guard.ts">
+import { CanActivate, ExecutionContext, ForbiddenException, Injectable } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
+import * as crypto from 'crypto';
+import type { Request, Response } from 'express';
+
+interface OAuthRequest extends Request {
+  oauthState?: string;
+}
+
+type OAuthResponse = Response;
+
+const OAUTH_STATE_COOKIE = 'oauth_state';
+
+const OAUTH_STATE_COOKIE_OPTS = {
+  httpOnly: true,
+  secure: process.env.NODE_ENV === 'production',
+  sameSite: 'lax' as const,
+  path: '/api/auth',
+  maxAge: 10 * 60 * 1000, // 10 minutes
+};
+
+@Injectable()
+export class GoogleAuthGuard extends AuthGuard('google') {
+  async canActivate(context: ExecutionContext): Promise<boolean> {
+    const request = context.switchToHttp().getRequest<OAuthRequest>();
+    const response = context.switchToHttp().getResponse<OAuthResponse>();
+
+    /*
+     * There are two requests in the OAuth flow:
+     *
+     * 1. /auth/google
+     *    Start a new OAuth transaction.
+     *
+     * 2. /auth/google/callback
+     *    Verify the state returned by Google.
+     */
+
+    const isCallback = request.path.endsWith('/google/callback');
+
+    if (!isCallback) {
+      /*
+       * Generate an unpredictable value that binds this OAuth
+       * transaction to the browser that started it.
+       */
+      const state = crypto.randomBytes(32).toString('base64url');
+
+      /*
+       * Store the state in a short-lived HttpOnly cookie.
+       *
+       * The browser cannot read this cookie through JavaScript.
+       */
+      response.cookie(
+        OAUTH_STATE_COOKIE,
+        state,
+        OAUTH_STATE_COOKIE_OPTS,
+      );
+
+      /*
+       * Tell Passport to send this exact state value to Google.
+       */
+      request.oauthState = state;
+
+      return super.canActivate(context) as Promise<boolean>;
+    }
+
+    /*
+     * OAuth callback:
+     *
+     * Google should return:
+     *
+     *   ?code=...&state=<same-value-we-created>
+     */
+
+    const returnedState = request.query.state;
+
+    const storedState = request.cookies?.[OAUTH_STATE_COOKIE];
+
+    if (
+      typeof returnedState !== 'string' ||
+      typeof storedState !== 'string'
+    ) {
+      throw new ForbiddenException('Invalid OAuth state');
+    }
+
+    /*
+     * Compare the two values using a timing-safe comparison.
+     */
+    const returnedBuffer = Buffer.from(returnedState);
+    const storedBuffer = Buffer.from(storedState);
+
+    if (
+      returnedBuffer.length !== storedBuffer.length ||
+      !crypto.timingSafeEqual(returnedBuffer, storedBuffer)
+    ) {
+      throw new ForbiddenException('Invalid OAuth state');
+    }
+
+    /*
+     * State has now been consumed successfully.
+     *
+     * Delete it so the same OAuth transaction cannot be reused.
+     */
+    response.clearCookie(OAUTH_STATE_COOKIE, {
+      path: '/api/auth',
+    });
+
+    return super.canActivate(context) as Promise<boolean>;
+  }
+
+  getAuthenticateOptions(
+    context: ExecutionContext,
+  ): Record<string, unknown> {
+    const request = context.switchToHttp().getRequest<OAuthRequest>();
+
+    /*
+     * On the initial /auth/google request, send our generated
+     * state value to Passport.
+     */
+    if (request.oauthState) {
+      return {
+        state: request.oauthState,
+      };
+    }
+
+    /*
+     * On the callback, Passport only needs to process the
+     * authorization response. Our guard has already verified
+     * the state against the cookie.
+     */
+    return {};
+  }
+}
+</file>
+
+<file path="backend/src/auth/google.strategy.ts">
+import { Injectable, UnauthorizedException } from '@nestjs/common';
+import { PassportStrategy } from '@nestjs/passport';
+import { AuthService } from './auth.service';
+
+// passport-google-oauth20 does not include TypeScript declarations.
+const { Strategy } = require('passport-google-oauth20');
+
+interface GoogleProfile {
+  id: string;
+  emails?: Array<{
+    value: string;
+    verified?: boolean;
+  }>;
+}
+
+@Injectable()
+export class GoogleStrategy extends PassportStrategy(Strategy, 'google') {
+  constructor(private readonly authService: AuthService) {
+    super({
+      clientID: process.env.GOOGLE_CLIENT_ID!,
+      clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+      callbackURL: process.env.GOOGLE_CALLBACK_URL!,
+      scope: ['email', 'profile'],
+    });
+  }
+
+  async validate( accessToken: string,  refreshToken: string, profile: GoogleProfile) {
+    const emailObj = profile.emails?.[0];
+
+    if (!emailObj?.value) {
+      throw new UnauthorizedException(
+        'No email returned from Google account',
+      );
+    }
+
+    if (emailObj.verified === false) {
+      throw new UnauthorizedException(
+        'Google email address is not verified',
+      );
+    }
+
+    return this.authService.validateAndLinkSSOUser(
+      emailObj.value,
+      'google',
+      profile.id,
+    );
+  }
+}
+</file>
+
+<file path="backend/src/auth/jwt-auth.guard.ts">
+import { Injectable } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
+
+@Injectable()
+export class JwtAuthGuard extends AuthGuard('jwt') {}
+
+//Protects backend routes
+</file>
+
+<file path="backend/src/auth/jwt.strategy.ts">
+import { Injectable } from '@nestjs/common';
+import { PassportStrategy } from '@nestjs/passport';
+import { ExtractJwt, Strategy } from 'passport-jwt';
+
+@Injectable()
+export class JwtStrategy extends PassportStrategy(Strategy) {
+  constructor() {
+    super({
+      jwtFromRequest: ExtractJwt.fromAuthHeaderAsBearerToken(),
+      secretOrKey: process.env.JWT_SECRET!,
+      issuer: process.env.JWT_ISSUER!,
+      audience: process.env.JWT_AUDIENCE!,
+      algorithms: ['HS256'],
+      ignoreExpiration: false,
+    });
+  }
+
+  async validate(payload: { sub: string, amr: string[], sid: string }) {
+    return { 
+      userId: payload.sub,
+      authMethod: payload.amr?.[0] || 'unknown',
+      sessionId: payload.sid
+    };
+  } //used in the tasksController
+}
+
+//Verifies the access token and identifies the user
+</file>
+
+<file path="backend/src/common/filters/all-exceptions/all-exceptions.filter.spec.ts">
+import { AllExceptionsFilter } from './all-exceptions.filter';
+
+describe('AllExceptionsFilter', () => {
+  it('should be defined', () => {
+    expect(new AllExceptionsFilter()).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/common/filters/all-exceptions/all-exceptions.filter.ts">
+import { ArgumentsHost, Catch, ExceptionFilter, HttpException, HttpStatus } from '@nestjs/common';
+import { Request, Response } from 'express';
+import { Prisma} from '@prisma/client';
+
+@Catch()
+export class AllExceptionsFilter<T> implements ExceptionFilter {
+  catch(exception: unknown, host: ArgumentsHost) {
+    const ctx = host.switchToHttp();
+    const response = ctx.getResponse<Response>();
+    const request = ctx.getRequest<Request>();
+
+    let status = HttpStatus.INTERNAL_SERVER_ERROR;
+    let message: string | string[] = 'Internal server error';
+
+    if (exception instanceof HttpException) {
+      status = exception.getStatus();
+      const res = exception.getResponse();
+      message = typeof res === 'string' ? res : (res as any).message || message;
+    } else if (exception instanceof Prisma.PrismaClientValidationError) {
+      status = HttpStatus.BAD_REQUEST;
+      message = 'Invalid data sent to the database (check field formats).';
+    } else if (exception instanceof Prisma.PrismaClientKnownRequestError) {
+      status = HttpStatus.BAD_REQUEST;
+      message = `Database error (code ${exception.code}).`;
+    }
+
+    response.status(status).json({
+      statusCode: status,
+      path: request.url,
+      message,
+    });
+  }
+}
+</file>
+
+<file path="backend/src/common/logger/my-logger.service.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { MyLoggerService } from './my-logger.service';
+
+describe('MyLoggerService', () => {
+  let service: MyLoggerService;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      providers: [MyLoggerService],
+    }).compile();
+
+    service = module.get<MyLoggerService>(MyLoggerService);
+  });
+
+  it('should be defined', () => {
+    expect(service).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/common/logger/my-logger.service.ts">
+import { Injectable, LoggerService, LogLevel } from '@nestjs/common';
+
+@Injectable()
+export class MyLoggerService implements LoggerService {
+ 
+
+  log(message: string) {
+  console.log(JSON.stringify({ 
+    level: 'log', 
+    message, 
+    timestamp: new Date().toISOString() }));
+  }
+  
+  error(message: string, trace?: string) {
+  console.error(JSON.stringify({ 
+    level: 'error', 
+    message, 
+    trace, 
+    timestamp: new Date().toISOString() }));
+  }
+  warn(message: string) {
+    console.error(JSON.stringify({ 
+    level: 'warn', 
+    message, 
+    timestamp: new Date().toISOString() }));
+  }
+
+  debug?(message: string) {
+   console.error(JSON.stringify({ 
+    level: 'debug', 
+    message, 
+    timestamp: new Date().toISOString() }));
+  }
+
+  verbose?(message: string) {
+    console.error(JSON.stringify({ 
+    level: 'verbose', 
+    message, 
+    timestamp: new Date().toISOString() }));
+  }
+}
+</file>
+
+<file path="backend/src/database/database.module.ts">
+import { Module } from '@nestjs/common';
+import { DatabaseService } from './database.service';
+
+@Module({
+  providers: [DatabaseService],
+  exports: [DatabaseService],
+})
+export class DatabaseModule {}
+</file>
+
+<file path="backend/src/database/database.service.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { DatabaseService } from './database.service';
+
+describe('DatabaseService', () => {
+  let service: DatabaseService;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      providers: [DatabaseService],
+    }).compile();
+
+    service = module.get<DatabaseService>(DatabaseService);
+  });
+
+  it('should be defined', () => {
+    expect(service).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/database/database.service.ts">
+import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common';
+import { PrismaClient } from '@prisma/client';
+
+@Injectable()
+export class DatabaseService extends PrismaClient implements OnModuleInit {
+  async onModuleInit() {
+    // Initialization logic here
+    await this.$connect();
+  }
+
+  async onModuleDestroy(){
+    await this.$disconnect();
+  }
+}
+</file>
+
+<file path="backend/src/health/health.controller.ts">
+import { Controller, Get } from '@nestjs/common';
+import { SkipThrottle } from '@nestjs/throttler';
+import { DatabaseService } from '../database/database.service';
+
+@SkipThrottle()
+@Controller('health')
+export class HealthController {
+  constructor(private db: DatabaseService) {}
+
+  @Get()
+  async check() {
+    await this.db.$queryRaw`SELECT 1`;
+    return { status: 'ok' };
+  }
+}
+</file>
+
+<file path="backend/src/tasks/dto/create-task.dto.ts">
+// src/tasks/dto/create-task.dto.ts
+import { IsString, IsNotEmpty, IsDateString, IsEnum } from 'class-validator';
+import { Priority } from '@prisma/client';
+
+export class CreateTaskDto {
+  @IsString()
+  @IsNotEmpty()
+  title!: string;
+
+  @IsDateString()
+  date!: string;
+
+  @IsEnum(Priority, { message: 'priority must be one of: Low, Normal, High' })
+  priority!: Priority;
+}
+</file>
+
+<file path="backend/src/tasks/dto/update-task.dto.ts">
+// src/tasks/dto/update-task.dto.ts
+import { PartialType } from '@nestjs/mapped-types';
+import { CreateTaskDto } from './create-task.dto';
+import { IsBoolean, IsOptional } from 'class-validator';
+
+export class UpdateTaskDto extends PartialType(CreateTaskDto) {
+  @IsOptional()
+  @IsBoolean()
+  completed?: boolean;
+}
+
+//we have added the dto of completed here, as no one want to mark the 
+//task completed as soon as the task is created.
+</file>
+
+<file path="backend/src/tasks/tasks.controller.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { TasksController } from './tasks.controller';
+import { TasksService } from './tasks.service';
+
+describe('TasksController', () => {
+  let controller: TasksController;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      controllers: [TasksController],
+      providers: [TasksService],
+    }).compile();
+
+    controller = module.get<TasksController>(TasksController);
+  });
+
+  it('should be defined', () => {
+    expect(controller).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/tasks/tasks.controller.ts">
+//Handles the HTTP endpoint
+
+import { Controller, Get, Post, Body, Patch, Param, Delete, Query, ParseUUIDPipe, ValidationPipe, UseGuards, Request } from '@nestjs/common';
+import { TasksService } from './tasks.service';
+import { CreateTaskDto } from './dto/create-task.dto';
+import { UpdateTaskDto } from './dto/update-task.dto';
+import { Priority } from '@prisma/client';
+import { JwtAuthGuard } from '../auth/jwt-auth.guard';
+
+@Controller('tasks')
+@UseGuards(JwtAuthGuard)// must pass 
+export class TasksController {
+  constructor(private readonly services: TasksService) {}
+
+  @Post()
+  create(@Body() createTaskDto: CreateTaskDto, @Request() req: any) {
+    return this.services.create(createTaskDto, req.user.userId);//jwtstrategy.validate -> payload.sub -> accessToken -> authservices.genTokens()
+  }
+
+  @Get()
+  findAll(
+    @Request() req: any,
+    @Query('priority') priority?: Priority,
+    @Query('completed') completed?: string, //params always arrives as strings
+  ) {
+    const completedBool = completed === undefined ? undefined : completed === 'true';
+    return this.services.findAll(req.user.userId, priority, completedBool);
+  }
+
+  @Get(':id')
+  findOne(@Param('id', ParseUUIDPipe) id: string, @Request() req: any) {
+    return this.services.findOne(id, req.user.userId);
+  }
+
+  @Patch(':id')
+  update(
+    @Param('id', ParseUUIDPipe) id: string, 
+    @Body(ValidationPipe) updateTaskDto: UpdateTaskDto, 
+    @Request() req: any) {
+    return this.services.update(id, req.user.userId, updateTaskDto);
+  }
+
+  @Delete(':id')
+  remove(@Param('id', ParseUUIDPipe) id: string, @Request() req: any) {
+    return this.services.remove(id, req.user.userId);
+  }
+}
+
+
+//id always int, but params are always strings, so we need to use ParseIntPipe to convert it to int.
+</file>
+
+<file path="backend/src/tasks/tasks.module.ts">
+import { Module } from '@nestjs/common';
+import { TasksService } from './tasks.service';
+import { TasksController } from './tasks.controller';
+import { DatabaseModule } from '../database/database.module';
+import { AuthModule } from '../auth/auth.module';
+
+@Module({
+  imports: [DatabaseModule, AuthModule],
+  controllers: [TasksController],
+  providers: [TasksService],
+})
+export class TasksModule {}
+</file>
+
+<file path="backend/src/tasks/tasks.service.spec.ts">
+import { Test, TestingModule } from '@nestjs/testing';
+import { TasksService } from './tasks.service';
+
+describe('TasksService', () => {
+  let service: TasksService;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      providers: [TasksService],
+    }).compile();
+
+    service = module.get<TasksService>(TasksService);
+  });
+
+  it('should be defined', () => {
+    expect(service).toBeDefined();
+  });
+});
+</file>
+
+<file path="backend/src/tasks/tasks.service.ts">
+import { Injectable, NotFoundException } from '@nestjs/common';
+import { Priority } from '@prisma/client';
+import { CreateTaskDto } from './dto/create-task.dto';
+import { UpdateTaskDto } from './dto/update-task.dto';
+import { DatabaseService } from '../database/database.service';
+
+@Injectable()
+export class TasksService {
+  constructor(private readonly db: DatabaseService) {}
+
+  async create(createTaskDto: CreateTaskDto, userId: string) {
+    return this.db.task.create({
+      data : {
+        ...createTaskDto, 
+        user : { connect: { id: userId } },
+      }});
+  }
+
+  async findAll(userId: string, priority?: Priority, completed?: boolean) {
+      return this.db.task.findMany({ 
+        where: {
+          userId, 
+          ...(priority && { priority }),//is there a value and if yes, what value
+          ...(completed !== undefined && { completed }), //checking for undefined as no matter if its true or false, but not undefined
+        }, 
+      });
+  }
+
+  async findOne(id: string, userId: string) {
+    const task = await this.db.task.findUnique({ 
+      where: { id }
+    });
+    if(!task || task.userId !== userId) {
+      throw new NotFoundException(`Task with ID ${id} not found`);
+    }
+    return task;
+  }
+
+  async update(id: string, userId: string, updateTaskDto: UpdateTaskDto) {
+    await this.findOne(id, userId); // Check if the task exists before updating
+    return this.db.task.update({  //mutation
+      where: { id },
+      data: updateTaskDto 
+    });
+  }
+
+  async remove(id: string, userId: string) {
+    await this.findOne(id, userId); // Check if the task exists before deleting
+    return this.db.task.delete({ //mutation
+      where: { id } 
+    });
+  }
+}
+</file>
+
+<file path="backend/src/app.module.ts">
+import { Module } from '@nestjs/common';
+import { TasksModule } from './tasks/tasks.module';
+import { ThrottlerModule, ThrottlerGuard } from '@nestjs/throttler';
+import { APP_GUARD } from '@nestjs/core';
+import { MyLoggerService } from './common/logger/my-logger.service';
+import { AuthModule } from './auth/auth.module';
+import { DatabaseModule } from './database/database.module';
+import { HealthController } from './health/health.controller';
+
+@Module({
+  imports: [
+    TasksModule,
+    DatabaseModule,
+    ThrottlerModule.forRoot({
+      throttlers: [
+        {
+          ttl: 60000,
+          limit: 15,
+        },
+      ],
+    }),
+    AuthModule,
+  ],
+  controllers: [HealthController],
+  providers: [
+    {
+      provide: APP_GUARD,
+      useClass: ThrottlerGuard,
+    },
+    MyLoggerService,
+  ],
+})
+export class AppModule {}
+
+//why small pieces connected instead of single file?
+//dependency injection is used to make the code more modular and testable.
+</file>
+
+<file path="backend/src/main.ts">
+import 'reflect-metadata';
+import { NestFactory } from '@nestjs/core';
+import { AppModule } from './app.module';
+import { AllExceptionsFilter } from './common/filters/all-exceptions/all-exceptions.filter';
+import { MyLoggerService } from './common/logger/my-logger.service';
+import cookieParser =  require('cookie-parser');
+import { ValidationPipe } from '@nestjs/common';
+import helmet from 'helmet';
+const express = require('express');
+
+const REQUIRED_ENV_VARS = [
+  'JWT_SECRET', 'JWT_ISSUER', 'JWT_AUDIENCE', 'FRONTEND_ORIGIN', 
+  'DATABASE_URL', 'GOOGLE_CLIENT_ID', 
+  'GOOGLE_CLIENT_SECRET', 'GOOGLE_CALLBACK_URL',
+] as const;
+
+async function bootstrap() {
+  const FRONTEND_ORIGIN = process.env.FRONTEND_ORIGIN?.replace(/\/$/, '');
+  
+  for (const key of REQUIRED_ENV_VARS) {
+    if (!process.env[key]) {
+      throw new Error(`${key} environment variable is required but was not set.`);
+    }
+  }
+
+  if (process.env.NODE_ENV === 'production' && !process.env.GOOGLE_CALLBACK_URL!.startsWith('https://') && !process.env.GOOGLE_CALLBACK_URL!.includes('localhost')) {
+    throw new Error('GOOGLE_CALLBACK_URL must use https:// in production.');
+  }
+  
+  const app = await NestFactory.create(AppModule, {
+    logger: new MyLoggerService(),
+  });
+  app.use(helmet());
+  app.enableShutdownHooks();
+  app.use(cookieParser());
+  app.enableCors({
+    origin: FRONTEND_ORIGIN, // your frontend's actual origin
+    credentials: true,
+  });
+  app.setGlobalPrefix('api');
+  app.useGlobalFilters(new AllExceptionsFilter());
+  app.use(express.json({ limit: '10kb' }));
+  app.useGlobalPipes(
+    new ValidationPipe({ 
+      whitelist: true, //strips the unknown properties
+      forbidNonWhitelisted: true, //adv 
+      transform: true, //more predictable DTO behavior
+    }),
+  );
+  await app.listen(process.env.PORT ?? 3000);
+}
+
+bootstrap();
+</file>
+
+<file path="backend/.dockerignore">
+node_modules
+dist
+.git
+.env
+.env.*
+coverage
+*.log
+*.tsbuildinfo
+</file>
+
+<file path="backend/.gitignore">
+node_modules
+# Keep environment variables out of version control
+.env
+</file>
+
+<file path="backend/Dockerfile">
+FROM node:20.19-bookworm-slim AS builder
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
+
+COPY package.json package-lock.json ./
+RUN npm ci
+
+COPY prisma ./prisma
+COPY tsconfig.json ./
+COPY src ./src
+
+RUN npx prisma generate
+RUN npm run build
+
+
+FROM node:20.19-bookworm-slim AS runtime
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+
+RUN apt-get update && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
+
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev
+
+COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/node_modules/.prisma ./node_modules/.prisma
+
+EXPOSE 3000
+
+USER node
+
+CMD ["node", "dist/main.js"]
+</file>
+
+<file path="backend/package.json">
+{
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "start:dev": "node --env-file=.env --watch -r ts-node/register src/main.ts",
+    "prisma:deploy": "prisma migrate deploy",
+    "postinstall": "prisma skills sync || exit 0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/passport-google-oauth20": "^2.0.17",
+    "@types/passport-jwt": "^4.0.1",
+    "prisma": "^5.22.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@nestjs/mapped-types": "^12.0.0",
+    "@nestjs/common": "^12.0.1",
+    "@nestjs/core": "^12.0.1",
+    "@nestjs/jwt": "^12.0.1",
+    "@nestjs/passport": "^12.0.0",
+    "@nestjs/platform-express": "^12.0.1",
+    "@nestjs/throttler": "^6.7.1",
+    "@prisma/client": "^5.22.0",
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "helmet": "^8.3.0",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-jwt": "^4.0.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  }
+}
+</file>
+
+<file path="backend/tsconfig.json">
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2021",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strict": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.spec.ts"]
+}
+</file>
+
+<file path="frontend/app/auth/callback/page.tsx">
+'use client';
+
+import { createElement, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import { ensureSession } from '@/lib/auth';
+
+export default function AuthCallbackPage() {
+  const router = useRouter();
+
+  useEffect(() => {
+    let active = true;
+
+    ensureSession()
+      .then((ok) => {
+        if (!active) return;
+
+        if (ok) {
+          router.replace('/tasks');
+        } else {
+          router.replace('/login');
+        }
+      })
+      .catch(() => {
+        if (active) {
+          router.replace('/login');
+        }
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [router]);
+
+  return createElement('p', null, 'Signing you in...');
+}
+</file>
+
+<file path="frontend/app/login/page.tsx">
+// @ts-nocheck React type declarations are not available in this project.
+'use client';
+
+// @ts-expect-error React type declarations are not available in this project.
+import { useState, type FormEvent } from 'react';
+import { useRouter } from 'next/navigation';
+import { apiFetch } from '@/lib/api';
+import { setAccessToken } from '@/lib/auth';
+import { API_BASE_URL } from '@/lib/config';
+
+export default function LoginPage() {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const router = useRouter();
+
+  async function handleSubmit(e: FormEvent) {
+    e.preventDefault();
+    setError('');
+    setSubmitting(true);
+
+    try {
+      const data = await apiFetch('/auth/login', {
+        method: 'POST',
+        body: JSON.stringify({ email, password }),
+      });
+      setAccessToken(data.accessToken);
+      router.push('/tasks');
+    } catch {
+      setError('Invalid email or password.');
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  return (
+    <div className="auth-page">
+      <h1>Log in</h1>
+      <form onSubmit={handleSubmit} className="form">
+        <label>
+          Email
+          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+        </label>
+        <label>
+          Password
+          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+        </label>
+        {error && <p className="error-message">{error}</p>}
+        <button type="submit" disabled={submitting}>
+          {submitting ? 'Logging in...' : 'Log in'}
+        </button>
+      </form>
+      <p className='auth-footer'>Don&apos;t have an account? <a href="/signup">Sign up</a></p>
+
+      <a 
+        href={`${API_BASE_URL}/auth/google`}
+        className="btn"
+        style={{ width: '100%', textDecoration: 'none', display: 'inline-block' }}
+      >
+        Continue with Google
+      </a>
+
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/signup/page.tsx">
+'use client';
+
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { apiFetch } from '@/lib/api';
+import { setAccessToken } from '@/lib/auth';
+import { API_BASE_URL } from '@/lib/config';
+
+export default function SignupPage() {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const router = useRouter();
+
+  async function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    setError('');
+    setSubmitting(true);
+
+    try {
+      const data = await apiFetch('/auth/register', {
+        method: 'POST',
+        body: JSON.stringify({ email, password }),
+      });
+      setAccessToken(data.accessToken);
+      router.push('/tasks');
+    } catch {
+      setError('Could not create account. Email may already be in use.');
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  return (
+    <div className="auth-page">
+      <h1>Sign up</h1>
+      <form onSubmit={handleSubmit} className="form">
+        <label>
+          Email
+          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+        </label>
+        <label>
+          Password
+          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={6} />
+        </label>
+        {error && <p className="error-message">{error}</p>}
+        <button type="submit" disabled={submitting}>
+          {submitting ? 'Creating account...' : 'Sign up'}
+        </button>
+      </form>
+      <p className='auth-footer'>Already have an account? <a href="/login">Log in</a></p>
+    
+      <a 
+        href={`${API_BASE_URL}/auth/google`}
+        className="btn"
+        style={{ width: '100%', textDecoration: 'none', display: 'inline-block' }}
+      >
+        Continue with Google
+      </a>
+
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/tasks/completed/page.tsx">
+import CompletedTaskList from '@/components/CompletedTasks';
+
+
+export default async function CompletedTasksPage() {
+  return <CompletedTaskList />;
+}
+</file>
+
+<file path="frontend/app/tasks/form/page.tsx">
+import TaskForm from '@/components/TaskForm';
+
+export default function TaskFormPage() {
+  return <TaskForm />;
+}
+</file>
+
+<file path="frontend/app/tasks/layout.tsx">
+'use client';
+
+import { useEffect, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { ensureSession } from '@/lib/auth';
+
+export default function TasksLayout({ children }: { children: React.ReactNode }) {
+  const router = useRouter();
+  const [isAuth, setIsAuth] = useState(false);
+  const [checked, setChecked] = useState(false);
+
+  useEffect(() => {
+    ensureSession().then((ok) => {
+      if (ok) {
+        setIsAuth(true);
+      } else {
+        router.push('/login');
+      }
+      setChecked(true);
+    });
+  }, [router]);
+
+  // Prevent rendering the task components if not authenticated
+  if (!checked || !isAuth) return null;
+
+  return <>{children}</>;
+}
+</file>
+
+<file path="frontend/app/tasks/page.tsx">
+import OngoingTaskList from '@/components/OngoingTask';
+
+
+export default async function OngoingTasksPage() {
+  return <OngoingTaskList/>;
+}
+</file>
+
+<file path="frontend/app/error.tsx">
+//used for handling the "backend is down" case
+"use client";
+
+export default function Error({
+  error,
+  reset,
+}: {
+  error: Error;
+  reset: () => void;
+}) {
+  return (
+    <div className="app">
+      <h2>Something went wrong</h2>
+      <p>{error.message || 'Could not load tasks.'}</p>
+      <button className="btn" onClick={() => reset()}>Try again</button>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/globals.css">
+:root {
+  /* Color tokens */
+  --color-bg: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-ink: #1c1d1f;
+  --color-muted: #6b6f76;
+  --color-border: #e4e4e1;
+  --color-accent: #2f6f4e;
+  --color-accent-hover: #255a3f;
+  --color-danger: #b23a2e;
+  --color-danger-bg: #fbeceb;
+  --color-success: #2f6f4e;
+  --color-success-bg: #eaf3ee;
+
+  /* Priority tokens */
+  --priority-low: #7c8b99;
+  --priority-normal: #b98900;
+  --priority-high: #b23a2e;
+
+  /* Type */
+  --font-display: sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  /* Layout */
+  --content-width: 640px;
+  --radius: 6px;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app {
+  animation: page-enter 420ms ease-out;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* ---------- Accessibility: visible keyboard focus ---------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Respect reduced-motion preference ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* Auth pages (login/signup) */
+.auth-page {
+  max-width: 360px;
+  margin: var(--space-8) auto 0;
+  padding: 0 var(--space-4);
+}
+
+.auth-page h1 {
+  margin-bottom: var(--space-6);
+}
+
+.auth-page .form label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  margin-bottom: var(--space-4);
+}
+
+.auth-page .form input {
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.auth-page .form input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.auth-page .form button {
+  margin-top: var(--space-2);
+  width: 100%;
+}
+
+.auth-footer {
+  margin-top: var(--space-6);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.auth-footer a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+.nav {
+  display: flex;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-4) var(--space-5);
+  /* border-bottom: 1px solid var(--color-border); */
+  background: var(--color-surface);
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  text-decoration: none;
+  padding-bottom: var(--space-1);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-ink);
+}
+
+.nav-link.active {
+  color: var(--color-ink);
+  /* border-bottom-color: var(--color-accent); */
+}
+
+/* ============================================
+   Page shell
+   ============================================ */
+.app {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-5) var(--space-8);
+}
+
+.app-title {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-5);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.toolbar h2 {
+  font-size: 1.1rem;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  border-color: var(--color-ink);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Primary action — submit buttons, "Add task" */
+.toolbar .btn,
+.form button[type='submit'] {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+
+.toolbar .btn:hover,
+.form button[type='submit']:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+/* ============================================
+   Form
+   ============================================ */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  margin-bottom: var(--space-6);
+  max-width: 420px;
+}
+
+.form input,
+.form select {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: var(--color-accent);
+}
+
+.form > div {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* ============================================
+   Task list
+   ============================================ */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.item input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-accent);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.item > div:not(.actions) {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.details {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  margin-top: var(--space-1);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Priority dot — see optional JSX enhancement below */
+.details::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--priority-normal);
+}
+
+.item[data-priority='Low'] .details::before {
+  background: var(--priority-low);
+}
+.item[data-priority='High'] .details::before {
+  background: var(--priority-high);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+/* ============================================
+   Status messages
+   ============================================ */
+.error-message,
+.success-message {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-4);
+}
+
+.error-message {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.success-message {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+/* ============================================
+   Responsive — mobile first, this is the
+   "shrink down" breakpoint for narrow screens
+   ============================================ */
+@media (max-width: 480px) {
+  .app {
+    padding: var(--space-5) var(--space-4) var(--space-6);
+  }
+
+  .item {
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: var(--space-2);
+  }
+
+  .form {
+    max-width: 100%;
+  }
+
+  .nav {
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+  }
+}
+</file>
+
+<file path="frontend/app/layout.tsx">
+import type { Metadata } from 'next';
+import './globals.css';
+import Nav from '@/components/Nav';
+
+export const metadata: Metadata = {
+  title: 'Todo App',
+  description: 'Generated by create next app',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <Nav />
+        {children}
+      </body>
+    </html>
+  );
+}
+</file>
+
+<file path="frontend/app/loading.tsx">
+export default function Loading() {
+  return <p style={{ padding: '2rem' }}>Loading tasks...</p>;
+}
+</file>
+
+<file path="frontend/app/page.tsx">
+import { redirect } from 'next/navigation';
+
+export default function Home() {
+  redirect('/tasks');
+}
+</file>
+
+<file path="frontend/components/CompletedTasks.tsx">
+'use client';
+
+import { useEffect, useState } from 'react';
+import { apiFetch } from '@/lib/api';
+import { Task } from '@/types/tasks';
+
+export default function CompletedTaskList() {
+  const [tasks, setTasks] = useState<Task[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+
+  useEffect(() => {
+    apiFetch('/tasks?completed=true')
+      .then(setTasks)
+      .catch((err) => {
+        console.error(err);
+        setError('Failed to fetch tasks');
+      })
+      .finally(() => setLoading(false));
+  }, []);
+
+  const handleRedo = async (id: number) => {
+    setError('');
+    try {
+      await apiFetch(`/tasks/${id}`, {
+        method: 'PATCH',
+        body: JSON.stringify({
+          completed: false,
+          priority: 'Normal',
+          date: new Date().toISOString(),
+        }),
+      });
+      setTasks(prev => prev.filter(t => t.id !== id));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to redo task');
+    }
+  };
+
+  if (loading) return <p>Loading tasks...</p>;
+  if (error) return <p className="error-message">{error}</p>;
+  
+  return (
+    <div className="app">
+      <h1 className="app-title">Completed Tasks</h1>
+      {error && <p className="error-message">{error}</p>}
+
+      <ul className="list">
+        {tasks.map(task => (
+          <li key={task.id} className="item" data-priority={task.priority}>
+            <div>
+              <div className="title">{task.title}</div>
+              <div className="details">{task.date.slice(0, 10)}, {task.priority}</div>
+            </div>
+            <div className="actions">
+              <button className="btn" onClick={() => handleRedo(task.id)}>Redo</button>
+            </div>
+          </li>
+        ))}
+        { tasks.length === 0 && (
+          <p>(No completed tasks)</p>
+        )}
+        { tasks.length !== 0 && (
+          <p> (Click the redo, if the task is undone.) </p>
+        )}
+      </ul>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/components/Nav.tsx">
+'use client';
+
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
+import { useSyncExternalStore } from 'react';
+import { isLoggedIn, subscribe, logout } from '@/lib/auth';
+
+export default function Nav() {
+  const pathname = usePathname();
+  const router = useRouter();
+  const loggedIn  = useSyncExternalStore(subscribe, isLoggedIn, () => false);
+
+  async function handleLogout(){
+    await logout();
+    router.push('/login');
+  }
+
+  if(!loggedIn) return null;
+
+  return (
+    <nav className="nav">
+      <Link href="/tasks" className={`nav-link ${pathname === '/tasks' ? 'active' : ''}`}>Ongoing</Link>
+      <Link href="/tasks/completed" className={`nav-link ${pathname === '/tasks/completed' ? 'active' : ''}`}>Completed</Link>
+      <Link href="/tasks/form" className={`nav-link ${pathname === '/tasks/form' ? 'active' : ''}`}>Add Task</Link>
+      <button onClick={handleLogout} className="nav-link">Log out</button>
+    </nav>
+  );
+}
+
+//nav goes to the layout, because its constant and should be on every page, but locked in the signup/login pages.
+</file>
+
+<file path="frontend/components/OngoingTask.tsx">
+'use client';
+
+import { useState, useEffect} from 'react';
+import Link from 'next/link';
+import { apiFetch } from '@/lib/api';
+import { Task } from '@/types/tasks';
+
+export default function OngoingTaskList() {
+  const [tasks, setTasks] = useState<Task[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+
+  useEffect(() => {
+    apiFetch('/tasks?completed=false')
+      .then(setTasks)
+      .catch((err) => {
+        console.error(err);
+        setError('Failed to fetch tasks');
+      })
+      .finally(() => setLoading(false));
+  }, []);
+
+  const handleComplete = async (id: number) => {
+    setError('');
+    try {
+      await apiFetch(`/tasks/${id}`, {
+        method: 'PATCH',
+        body: JSON.stringify({ completed: true }),
+      });
+      setTasks(prev => prev.filter(t => t.id !== id));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to complete task');
+    } 
+  };
+
+  const handleDelete = async (id: number) => {
+    setError('');
+    try {
+      await apiFetch(`/tasks/${id}`, { method: 'DELETE' });
+      setTasks(prev => prev.filter(t => t.id !== id));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to delete task');
+    }
+  };
+
+  if (loading) return <p>Loading tasks...</p>;
+  if (error) return <p className="error-message">{error}</p>;
+
+  return (
+    <div className="app">
+      <h1 className="app-title">Ongoing Tasks</h1>
+      
+      {error && <p className="error-message">{error}</p>}
+
+      <ul className="list">
+        {tasks.map(task => (
+          <li key={task.id} className="item" data-priority={task.priority}>
+            <input
+              type="checkbox"
+              checked={false}
+              onChange={() => handleComplete(task.id)}
+            />
+            <div>
+              <div className="title">{task.title}</div>
+              <div className="details">{task.date.slice(0, 10)}, {task.priority}</div>
+            </div>
+
+            <div className="actions">
+                <Link className="btn" href={`/tasks/form?id=${task.id}`}>Edit</Link>
+                <button className="btn" onClick={() => handleDelete(task.id)}>Delete</button>
+            </div>
+          </li>
+        ))}
+      </ul>
+      {tasks.length === 0 && (
+        <p>(No ongoing tasks)</p>
+      )}
+      {tasks.length !== 0 && (
+        <p> (Tick the checkbox to mark as complete) </p>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/components/TaskForm.tsx">
+'use client';
+
+import { useState, useEffect } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { apiFetch } from '@/lib/api';
+import { Task, Priority } from '@/types/tasks';
+
+export default function TaskForm() {
+  const searchParams = useSearchParams();
+  const id = searchParams.get('id');
+  const router = useRouter();
+  const isEditing = !!id;
+
+  const [title, setTitle] = useState('');
+  const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
+  const [priority, setPriority] = useState<Priority>('Normal');
+  const [loading, setLoading] = useState(isEditing);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+
+  useEffect(() => {
+    if(!id) return;
+    apiFetch(`/tasks/${id}`)
+      .then((task: Task) => {
+        setTitle(task.title);
+        setDate(task.date.slice(0, 10));
+        setPriority(task.priority);
+      })
+      .catch(() => {
+        setError('Failed to fetch task');
+      })
+      .finally(() => setLoading(false));
+  }, [id]);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    try {
+      const isoDate = new Date(date).toISOString();
+      const body = JSON.stringify({title, date: isoDate, priority});
+      
+      
+      if (id){
+        await apiFetch(`/tasks/${id}`, {method: 'PATCH', body});
+        setSuccessMessage('Task updated successfully.');
+      } else {
+        await apiFetch('/tasks', {method: 'POST', body});
+        setSuccessMessage('Task added successfully.');
+        setTitle('');
+      }
+      
+      router.refresh();
+    } catch {
+      setError('Something went wrong');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (loading) return <p> Loading...</p>
+
+  return (
+    <div className="app">
+      <h1 className="app-title">{isEditing ? 'Update Task' : 'Add Task'}</h1>
+
+      {error && <p className='error-message'>{error}</p>}
+      {successMessage && <p className='success-message'>{successMessage}</p>}
+
+      <form onSubmit={handleSubmit} className="form">
+        <input placeholder="Title" value={title} onChange={e => setTitle(e.target.value)} />
+        <input type="date" value={date} onChange={e => setDate(e.target.value)} />
+        <select value={priority} onChange={e => setPriority(e.target.value as Priority)}>
+          <option>Low</option>
+          <option>Normal</option>
+          <option>High</option>
+        </select>
+        <button className="btn" type="submit" disabled={submitting}>
+          {submitting ? 'Saving...' : isEditing ? 'Update' : 'Create'}
+        </button>
+      </form>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/lib/api.ts">
+//Makes authenticated API requests
+
+import { getAccessToken, refreshSession, setAccessToken } from './auth';
+import { API_BASE_URL } from './config';
+
+export async function apiFetch(path: string, options: RequestInit = {}) {
+  const doFetch = () => {
+    const token = getAccessToken();
+    return fetch(`${API_BASE_URL}${path}`, {
+      ...options,
+      credentials: 'include',
+      headers: {
+        'Content-Type': 'application/json',
+        ...(token && { Authorization: `Bearer ${token}` }),
+        ...options.headers,
+      },
+    });
+  };
+
+  let res = await doFetch();
+
+  // Don't auto-refresh-and-retry on the auth endpoints themselves —
+  // a 401 from /auth/login means "wrong password," not "expired session."
+  const isAuthRoute = path.startsWith('/auth/');
+
+  if (res.status === 401 && !isAuthRoute) {
+    const refreshed = await refreshSession();
+    if (refreshed) {
+      res = await doFetch();
+    } else {
+      setAccessToken(null);
+      if (typeof window !== 'undefined') {
+        // This utility is outside React, so use a full navigation for auth expiry.
+        window.location.replace('/login');
+      }
+      throw new Error('Session expired');
+    }
+  }
+
+  if (!res.ok) {
+    throw new Error(`API error: ${res.status}`);
+  }
+
+  return res.json();
+}
+</file>
+
+<file path="frontend/lib/auth.ts">
+//Manages authentication state/tokens
+import { API_BASE_URL } from "./config";
+
+let accessToken: string | null = null;
+let listeners: Array<() => void> = []; //again
+let refreshInFlight: Promise<boolean> | null = null;//prevents 2 simultaneous refreshes
+
+function notify(){
+  listeners.forEach((l) => l());
+}
+
+export function getAccessToken(): string | null {
+  return accessToken;
+}
+
+export function setAccessToken(token: string | null) {
+  accessToken = token;
+  notify();
+}
+
+export function isLoggedIn(): boolean {
+  return !!accessToken;
+}
+
+// Lets Nav re-render when the token changes for reasons other than
+// navigation (e.g. a background refresh from apiFetch's 401 handler).
+export function subscribe(listener: () => void): () => void {
+  listeners.push(listener);
+  return () => { listeners = listeners.filter((l) => l !== listener); };
+} //again
+
+// Single-flight: shared between the initial-load check (ensureSession)
+// and apiFetch's mid-session 401 handler, so two near-simultaneous
+// triggers don't fire two refreshes and trip the backend's reuse detection.
+export function refreshSession(): Promise<boolean> {
+  refreshInFlight ??= fetch(`${API_BASE_URL}/auth/refresh`, //confirming that the refreshes is not happening now.
+    {method: 'POST',
+    credentials: 'include', // includes the cookie with rehhq
+  })
+    .then(async (res) => {
+      if (!res.ok) { setAccessToken(null); return false; }
+      const data = await res.json();
+      setAccessToken(data.accessToken);
+      return true;
+    })
+    .catch(() => { setAccessToken(null); return false; })
+    .finally(() => { refreshInFlight = null; });
+
+  return refreshInFlight;
+}
+
+// Called once on app/route mount to restore a session after a reload,
+// since the in-memory token doesn't survive one.
+export function ensureSession(): Promise<boolean> {
+  if (accessToken) return Promise.resolve(true);
+  return refreshSession();
+}
+
+export async function logout() {
+  await fetch(
+    `${API_BASE_URL}/auth/logout`, 
+    { 
+      method: 'POST', 
+      credentials: 'include' 
+    }).catch(() => {});
+  setAccessToken(null);
+}
+</file>
+
+<file path="frontend/lib/config.ts">
+export const API_BASE_URL = (() => {
+  const url = process.env.NEXT_PUBLIC_API_URL;
+  if (!url) throw new Error('NEXT_PUBLIC_API_URL environment variable is required but was not set.');
+  return url.replace(/\/$/, '');
+})();
+</file>
+
+<file path="frontend/public/file.svg">
+<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>
+</file>
+
+<file path="frontend/public/globe.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>
+</file>
+
+<file path="frontend/public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="frontend/public/vercel.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+</file>
+
+<file path="frontend/public/window.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>
+</file>
+
+<file path="frontend/types/tasks.ts">
+export type Priority = 'Low' | 'Normal' | 'High';
+
+export interface Task {
+  id: number;
+  title: string;
+  date: string;       // ISO string, e.g. "2026-09-01T00:00:00.000Z"
+  priority: Priority;
+  completed: boolean;
+  createdAt: string;
+  updatedAt: string;
+}
+</file>
+
+<file path="frontend/.dockerignore">
+node_modules
+.next
+.git
+.env
+.env.*
+coverage
+*.log
+*.tsbuildinfo
+</file>
+
+<file path="frontend/.gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+</file>
+
+<file path="frontend/Dockerfile">
+FROM node:20.19-bookworm-slim AS builder
+
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+
+RUN npm ci
+
+COPY . .
+
+ARG NEXT_PUBLIC_API_URL
+ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
+
+RUN npm run build
+
+
+FROM node:20.19-bookworm-slim AS runner
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+ENV PORT=3001
+ENV HOSTNAME=0.0.0.0
+
+COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/.next/static ./.next/static
+COPY --from=builder /app/public ./public
+
+USER node
+
+EXPOSE 3001
+
+CMD ["node", "server.js"]
+</file>
+
+<file path="frontend/eslint.config.mjs">
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);
+
+export default eslintConfig;
+</file>
+
+<file path="frontend/next.config.ts">
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  output: "standalone",
+
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          {
+            key: "X-Frame-Options",
+            value: "DENY",
+          },
+          {
+            key: "X-Content-Type-Options",
+            value: "nosniff",
+          },
+        ],
+      },
+    ];
+  },
+};
+
+export default nextConfig;
+</file>
+
+<file path="frontend/package.json">
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001 --webpack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.3.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.4",
+    "tailwindcss": "^4",
+    "typescript": "5.9.3"
+  }
+}
+</file>
+
+<file path="frontend/postcss.config.mjs">
+const config = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+
+export default config;
+</file>
+
+<file path="frontend/README.md">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</file>
+
+<file path="frontend/tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "baseUrl": ".",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules"]
+}
+</file>
+
+</files>

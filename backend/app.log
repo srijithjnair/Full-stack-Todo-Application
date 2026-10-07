@@ -1,0 +1,2395 @@
+[2026-09-04T05:58:46.445Z] [LOG] Starting Nest application...
+[2026-09-04T05:58:46.472Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T05:58:46.523Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T05:58:46.591Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T05:58:46.589Z] [LOG] AppModule dependencies initialized
+[2026-09-04T05:58:46.604Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T05:58:46.612Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T05:58:46.615Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T05:58:46.616Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T05:58:46.618Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T05:58:46.611Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T05:58:50.658Z] [LOG] Nest application successfully started
+[2026-09-04T05:59:49.708Z] [LOG] Starting Nest application...
+[2026-09-04T05:59:49.740Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T05:59:49.753Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T05:59:49.831Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T05:59:49.814Z] [LOG] AppModule dependencies initialized
+[2026-09-04T05:59:49.816Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T05:59:49.842Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T05:59:49.843Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T05:59:49.846Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T05:59:49.847Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T05:59:49.848Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T05:59:53.367Z] [LOG] Nest application successfully started
+[2026-09-04T06:02:21.498Z] [LOG] Starting Nest application...
+[2026-09-04T06:02:21.530Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T06:02:21.543Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T06:02:21.616Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T06:02:21.630Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T06:02:21.614Z] [LOG] AppModule dependencies initialized
+[2026-09-04T06:02:21.638Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T06:02:21.640Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T06:02:21.642Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T06:02:21.644Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T06:02:21.646Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T06:02:25.741Z] [LOG] Nest application successfully started
+[2026-09-04T06:10:59.636Z] [LOG] Starting Nest application...
+[2026-09-04T06:10:59.668Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T06:10:59.680Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T06:10:59.746Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T06:10:59.761Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T06:10:59.744Z] [LOG] AppModule dependencies initialized
+[2026-09-04T06:10:59.768Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T06:10:59.771Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T06:10:59.773Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T06:10:59.774Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T06:10:59.775Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T06:11:43.639Z] [LOG] Starting Nest application...
+[2026-09-04T06:11:43.676Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T06:11:43.688Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T06:11:43.749Z] [LOG] AppModule dependencies initialized
+[2026-09-04T06:11:43.755Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T06:11:43.772Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T06:11:43.780Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T06:11:43.781Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T06:11:43.784Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T06:11:43.787Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T06:11:43.785Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T06:11:46.878Z] [LOG] Nest application successfully started
+[2026-09-04T09:13:49.311Z] [LOG] Starting Nest application...
+[2026-09-04T09:13:49.348Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T09:13:49.339Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T09:13:49.350Z] [LOG] AppModule dependencies initialized
+[2026-09-04T09:13:49.339Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T09:13:49.349Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T09:13:49.397Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T09:13:49.415Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T09:13:49.409Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T09:13:49.416Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T09:13:49.417Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T09:13:49.397Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T09:13:49.418Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T09:13:49.419Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T09:13:49.420Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T09:13:49.420Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T09:13:49.421Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T09:13:53.069Z] [LOG] Nest application successfully started
+[2026-09-04T09:15:53.670Z] [LOG] Starting Nest application...
+[2026-09-04T09:15:53.700Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T09:15:53.711Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T09:15:53.701Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T09:15:53.714Z] [LOG] AppModule dependencies initialized
+[2026-09-04T09:15:53.711Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T09:15:53.767Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T09:15:53.768Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T09:15:53.785Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T09:15:53.794Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T09:15:53.796Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T09:15:53.799Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T09:15:53.800Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T09:15:53.802Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T09:15:53.802Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T09:15:53.804Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T09:15:53.804Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T09:15:56.361Z] [LOG] Nest application successfully started
+[2026-09-04T09:19:39.373Z] [LOG] Starting Nest application...
+[2026-09-04T09:19:39.401Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T09:19:39.412Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T09:19:39.402Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T09:19:39.411Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T09:19:39.413Z] [LOG] AppModule dependencies initialized
+[2026-09-04T09:19:39.460Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T09:19:39.461Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T09:19:39.472Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T09:19:39.478Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T09:19:39.480Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T09:19:39.481Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T09:19:39.482Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T09:19:39.483Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T09:19:39.483Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T09:19:39.484Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T09:19:39.485Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T09:19:41.820Z] [LOG] Nest application successfully started
+[2026-09-04T09:22:24.201Z] [LOG] Starting Nest application...
+[2026-09-04T09:22:24.231Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T09:22:24.241Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T09:22:24.242Z] [LOG] AppModule dependencies initialized
+[2026-09-04T09:22:24.231Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T09:22:24.240Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T09:22:24.287Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T09:22:24.288Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T09:22:24.308Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T09:22:24.306Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T09:22:24.314Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T09:22:24.300Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T09:22:24.316Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T09:22:24.317Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T09:22:24.318Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T09:22:24.317Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T09:22:24.318Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T09:22:27.017Z] [LOG] Nest application successfully started
+[2026-09-04T09:34:16.500Z] [LOG] Starting Nest application...
+[2026-09-04T09:34:16.529Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T09:34:16.538Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T09:34:16.540Z] [LOG] AppModule dependencies initialized
+[2026-09-04T09:34:16.538Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T09:34:16.529Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T09:34:16.585Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T09:34:16.586Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T09:34:16.597Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T09:34:16.603Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T09:34:16.604Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T09:34:16.606Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T09:34:16.607Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T09:34:16.608Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T09:34:16.608Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T09:34:16.609Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T09:34:16.609Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T09:34:18.998Z] [LOG] Nest application successfully started
+[2026-09-04T10:00:49.092Z] [LOG] Starting Nest application...
+[2026-09-04T10:00:49.129Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T10:00:49.142Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T10:00:49.142Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T10:00:49.129Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T10:00:49.203Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T10:00:49.203Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T10:00:49.144Z] [LOG] AppModule dependencies initialized
+[2026-09-04T10:00:49.224Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T10:00:49.233Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T10:00:49.236Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T10:00:49.232Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T10:00:49.237Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T10:00:49.239Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T10:00:49.239Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T10:00:49.240Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T10:00:49.241Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T10:00:53.210Z] [LOG] Nest application successfully started
+[2026-09-04T10:20:59.842Z] [LOG] Starting Nest application...
+[2026-09-04T10:20:59.882Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T10:20:59.882Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T10:20:59.896Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T10:20:59.896Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T10:20:59.899Z] [LOG] AppModule dependencies initialized
+[2026-09-04T10:20:59.969Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T10:20:59.969Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T10:20:59.986Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T10:20:59.999Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T10:21:00.001Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T10:20:59.997Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T10:21:00.003Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T10:21:00.004Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T10:21:00.007Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T10:21:00.005Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T10:21:00.009Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T10:21:05.549Z] [LOG] Starting Nest application...
+[2026-09-04T10:21:05.583Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T10:21:05.599Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T10:21:05.583Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T10:21:05.598Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T10:21:05.600Z] [LOG] AppModule dependencies initialized
+[2026-09-04T10:21:05.665Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T10:21:05.665Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T10:21:05.677Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T10:21:05.684Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T10:21:05.686Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T10:21:05.689Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T10:21:05.690Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T10:21:05.692Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T10:21:05.693Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T10:21:05.694Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T10:21:05.695Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T10:21:08.154Z] [LOG] Nest application successfully started
+[2026-09-04T10:24:05.240Z] [LOG] Starting Nest application...
+[2026-09-04T10:24:05.271Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T10:24:05.283Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T10:24:05.284Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T10:24:05.286Z] [LOG] AppModule dependencies initialized
+[2026-09-04T10:24:05.272Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T10:24:05.341Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T10:24:05.342Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T10:24:05.354Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T10:24:05.361Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T10:24:05.364Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T10:24:05.363Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T10:24:05.366Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T10:24:05.366Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T10:24:05.367Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T10:24:05.368Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T10:24:05.369Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T10:24:09.561Z] [LOG] Nest application successfully started
+[2026-09-04T10:24:41.428Z] [LOG] Starting Nest application...
+[2026-09-04T10:24:41.463Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-04T10:24:41.464Z] [LOG] PassportModule dependencies initialized
+[2026-09-04T10:24:41.476Z] [LOG] JwtModule dependencies initialized
+[2026-09-04T10:24:41.477Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-04T10:24:41.479Z] [LOG] AppModule dependencies initialized
+[2026-09-04T10:24:41.542Z] [LOG] AuthModule dependencies initialized
+[2026-09-04T10:24:41.543Z] [LOG] TasksModule dependencies initialized
+[2026-09-04T10:24:41.556Z] [LOG] TasksController {/api/tasks}:
+[2026-09-04T10:24:41.564Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-04T10:24:41.566Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-04T10:24:41.569Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-04T10:24:41.570Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-04T10:24:41.571Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-04T10:24:41.571Z] [LOG] AuthController {/api/auth}:
+[2026-09-04T10:24:41.572Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-04T10:24:41.573Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-04T10:24:45.090Z] [LOG] Nest application successfully started
+[2026-09-05T05:38:08.277Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-05T05:38:08.314Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-05T05:38:08.243Z] [LOG] Starting Nest application...
+[2026-09-05T05:38:08.278Z] [LOG] PassportModule dependencies initialized
+[2026-09-05T05:38:08.375Z] [LOG] AuthModule dependencies initialized
+[2026-09-05T05:38:08.316Z] [LOG] AppModule dependencies initialized
+[2026-09-05T05:38:08.376Z] [LOG] TasksModule dependencies initialized
+[2026-09-05T05:38:08.390Z] [LOG] TasksController {/api/tasks}:
+[2026-09-05T05:38:08.314Z] [LOG] JwtModule dependencies initialized
+[2026-09-05T05:38:08.400Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-05T05:38:08.403Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-05T05:38:08.398Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-05T05:38:08.405Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-05T05:38:08.408Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-05T05:38:08.407Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-05T05:38:08.409Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-05T05:38:08.407Z] [LOG] AuthController {/api/auth}:
+[2026-09-05T05:38:14.508Z] [LOG] Starting Nest application...
+[2026-09-05T05:38:14.543Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-05T05:38:14.543Z] [LOG] PassportModule dependencies initialized
+[2026-09-05T05:38:14.555Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-05T05:38:14.557Z] [LOG] AppModule dependencies initialized
+[2026-09-05T05:38:14.611Z] [LOG] AuthModule dependencies initialized
+[2026-09-05T05:38:14.612Z] [LOG] TasksModule dependencies initialized
+[2026-09-05T05:38:14.624Z] [LOG] TasksController {/api/tasks}:
+[2026-09-05T05:38:14.554Z] [LOG] JwtModule dependencies initialized
+[2026-09-05T05:38:14.632Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-05T05:38:14.635Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-05T05:38:14.633Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-05T05:38:14.637Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-05T05:38:14.638Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-05T05:38:14.638Z] [LOG] AuthController {/api/auth}:
+[2026-09-05T05:38:14.639Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-05T05:38:14.640Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-05T05:38:17.556Z] [LOG] Nest application successfully started
+[2026-09-05T14:56:11.383Z] [LOG] Starting Nest application...
+[2026-09-05T14:56:11.417Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-05T14:56:11.430Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-05T14:56:11.417Z] [LOG] PassportModule dependencies initialized
+[2026-09-05T14:56:11.432Z] [LOG] AppModule dependencies initialized
+[2026-09-05T14:56:11.499Z] [LOG] AuthModule dependencies initialized
+[2026-09-05T14:56:11.499Z] [LOG] TasksModule dependencies initialized
+[2026-09-05T14:56:11.512Z] [LOG] TasksController {/api/tasks}:
+[2026-09-05T14:56:11.519Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-05T14:56:11.430Z] [LOG] JwtModule dependencies initialized
+[2026-09-05T14:56:11.520Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-05T14:56:11.522Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-05T14:56:11.523Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-05T14:56:11.526Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-05T14:56:11.527Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-05T14:56:11.525Z] [LOG] AuthController {/api/auth}:
+[2026-09-05T14:56:11.524Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-05T14:56:17.625Z] [LOG] Starting Nest application...
+[2026-09-05T14:56:17.661Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-05T14:56:17.661Z] [LOG] PassportModule dependencies initialized
+[2026-09-05T14:56:17.674Z] [LOG] JwtModule dependencies initialized
+[2026-09-05T14:56:17.674Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-05T14:56:17.677Z] [LOG] AppModule dependencies initialized
+[2026-09-05T14:56:17.743Z] [LOG] AuthModule dependencies initialized
+[2026-09-05T14:56:17.744Z] [LOG] TasksModule dependencies initialized
+[2026-09-05T14:56:17.761Z] [LOG] TasksController {/api/tasks}:
+[2026-09-05T14:56:17.771Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-05T14:56:17.776Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-05T14:56:17.773Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-05T14:56:17.777Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-05T14:56:17.778Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-05T14:56:17.779Z] [LOG] AuthController {/api/auth}:
+[2026-09-05T14:56:17.780Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-05T14:56:17.780Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-05T14:56:22.189Z] [LOG] Nest application successfully started
+[2026-09-08T05:02:00.119Z] [LOG] Starting Nest application...
+[2026-09-08T05:02:00.155Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-08T05:02:00.168Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-08T05:02:00.234Z] [LOG] AuthModule dependencies initialized
+[2026-09-08T05:02:00.235Z] [LOG] TasksModule dependencies initialized
+[2026-09-08T05:02:00.250Z] [LOG] TasksController {/api/tasks}:
+[2026-09-08T05:02:00.261Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-08T05:02:00.263Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-08T05:02:00.265Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-08T05:02:00.170Z] [LOG] AppModule dependencies initialized
+[2026-09-08T05:02:00.156Z] [LOG] PassportModule dependencies initialized
+[2026-09-08T05:02:00.167Z] [LOG] JwtModule dependencies initialized
+[2026-09-08T05:02:00.269Z] [LOG] AuthController {/api/auth}:
+[2026-09-08T05:02:00.270Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-08T05:02:00.268Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-08T05:02:00.267Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-08T05:02:00.271Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-08T05:02:05.133Z] [LOG] Nest application successfully started
+[2026-09-08T05:19:29.757Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-08T05:19:29.714Z] [LOG] Starting Nest application...
+[2026-09-08T05:19:29.757Z] [LOG] PassportModule dependencies initialized
+[2026-09-08T05:19:29.770Z] [LOG] JwtModule dependencies initialized
+[2026-09-08T05:19:29.773Z] [LOG] AppModule dependencies initialized
+[2026-09-08T05:19:29.771Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-08T05:19:29.842Z] [LOG] AuthModule dependencies initialized
+[2026-09-08T05:19:29.843Z] [LOG] TasksModule dependencies initialized
+[2026-09-08T05:19:29.857Z] [LOG] TasksController {/api/tasks}:
+[2026-09-08T05:19:29.867Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-08T05:19:29.869Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-08T05:19:29.871Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-08T05:19:29.872Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-08T05:19:29.874Z] [LOG] AuthController {/api/auth}:
+[2026-09-08T05:19:29.873Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-08T05:19:29.875Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-08T05:19:29.876Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-08T05:19:34.537Z] [LOG] Nest application successfully started
+[2026-09-10T06:17:08.509Z] [LOG] Starting Nest application...
+[2026-09-10T06:17:08.538Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T06:17:08.549Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T06:17:08.548Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T06:17:08.539Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T06:17:08.598Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T06:17:08.598Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T06:17:08.550Z] [LOG] AppModule dependencies initialized
+[2026-09-10T06:17:08.610Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T06:17:08.619Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T06:17:08.620Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T06:17:08.621Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T06:17:08.622Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T06:17:08.617Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T06:17:08.623Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T06:17:08.622Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T06:17:08.624Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T06:17:12.019Z] [LOG] Nest application successfully started
+[2026-09-10T06:19:55.992Z] [LOG] Starting Nest application...
+[2026-09-10T06:19:56.020Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T06:19:56.030Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T06:19:56.030Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T06:19:56.032Z] [LOG] AppModule dependencies initialized
+[2026-09-10T06:19:56.020Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T06:19:56.078Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T06:19:56.079Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T06:19:56.091Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T06:19:56.098Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T06:19:56.099Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T06:19:56.101Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T06:19:56.103Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T06:19:56.104Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T06:19:56.104Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T06:19:56.106Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T06:19:56.105Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T06:19:58.461Z] [LOG] Nest application successfully started
+[2026-09-10T06:57:53.676Z] [LOG] Starting Nest application...
+[2026-09-10T06:57:53.712Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T06:57:53.728Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T06:57:53.712Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T06:57:53.727Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T06:57:53.783Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T06:57:53.784Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T06:57:53.813Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T06:57:53.805Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T06:57:53.730Z] [LOG] AppModule dependencies initialized
+[2026-09-10T06:57:53.818Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T06:57:53.815Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T06:57:53.819Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T06:57:53.820Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T06:57:53.821Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T06:57:53.822Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T06:57:53.817Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T06:57:56.058Z] [LOG] Nest application successfully started
+[2026-09-10T07:02:32.815Z] [LOG] Starting Nest application...
+[2026-09-10T07:02:32.845Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:02:32.856Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:02:32.846Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:02:32.856Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:02:32.858Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:02:32.936Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:02:32.938Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:02:32.956Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:02:32.962Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:02:32.964Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:02:32.966Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:02:32.969Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:02:32.970Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:02:32.970Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:02:32.971Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:02:32.972Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:02:35.328Z] [LOG] Nest application successfully started
+[2026-09-10T07:05:23.930Z] [LOG] Starting Nest application...
+[2026-09-10T07:05:23.961Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:05:23.972Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:05:23.961Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:05:24.021Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:05:23.973Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:05:24.021Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:05:24.037Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:05:23.971Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:05:24.047Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:05:24.045Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:05:24.048Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:05:24.049Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:05:24.043Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:05:24.051Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:05:24.049Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:05:24.052Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:05:27.409Z] [LOG] Nest application successfully started
+[2026-09-10T07:09:39.698Z] [LOG] Starting Nest application...
+[2026-09-10T07:09:39.727Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:09:39.727Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:09:39.737Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:09:39.738Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:09:39.739Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:09:39.791Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:09:39.792Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:09:39.816Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:09:39.819Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:09:39.817Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:09:39.809Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:09:39.822Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:09:39.820Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:09:39.821Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:09:39.823Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:09:39.823Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:09:42.213Z] [LOG] Nest application successfully started
+[2026-09-10T07:14:45.115Z] [LOG] Starting Nest application...
+[2026-09-10T07:14:45.148Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:14:45.148Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:14:45.159Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:14:45.159Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:14:45.161Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:14:45.216Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:14:45.216Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:14:45.231Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:14:45.238Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:14:45.239Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:14:45.242Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:14:45.244Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:14:45.245Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:14:45.246Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:14:45.246Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:14:45.245Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:14:47.639Z] [LOG] Nest application successfully started
+[2026-09-10T07:20:10.031Z] [LOG] Starting Nest application...
+[2026-09-10T07:20:10.068Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:20:10.079Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:20:10.079Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:20:10.069Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:20:10.081Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:20:10.157Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:20:10.157Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:20:10.172Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:20:10.181Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:20:10.184Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:20:10.182Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:20:10.185Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:20:10.187Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:20:10.187Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:20:10.189Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:20:10.188Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:20:13.259Z] [LOG] Nest application successfully started
+[2026-09-10T07:23:56.388Z] [LOG] Starting Nest application...
+[2026-09-10T07:23:56.418Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-10T07:23:56.430Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-10T07:23:56.418Z] [LOG] PassportModule dependencies initialized
+[2026-09-10T07:23:56.429Z] [LOG] JwtModule dependencies initialized
+[2026-09-10T07:23:56.432Z] [LOG] AppModule dependencies initialized
+[2026-09-10T07:23:56.483Z] [LOG] AuthModule dependencies initialized
+[2026-09-10T07:23:56.484Z] [LOG] TasksModule dependencies initialized
+[2026-09-10T07:23:56.497Z] [LOG] TasksController {/api/tasks}:
+[2026-09-10T07:23:56.503Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-10T07:23:56.505Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-10T07:23:56.508Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-10T07:23:56.509Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-10T07:23:56.510Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-10T07:23:56.510Z] [LOG] AuthController {/api/auth}:
+[2026-09-10T07:23:56.511Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-10T07:23:56.512Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-10T07:23:58.773Z] [LOG] Nest application successfully started
+[2026-09-11T07:12:44.483Z] [LOG] Starting Nest application...
+[2026-09-11T07:12:44.512Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-11T07:12:44.527Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-11T07:12:44.529Z] [LOG] AppModule dependencies initialized
+[2026-09-11T07:12:44.527Z] [LOG] JwtModule dependencies initialized
+[2026-09-11T07:12:44.576Z] [LOG] AuthModule dependencies initialized
+[2026-09-11T07:12:44.512Z] [LOG] PassportModule dependencies initialized
+[2026-09-11T07:12:44.594Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-11T07:12:44.588Z] [LOG] TasksController {/api/tasks}:
+[2026-09-11T07:12:44.596Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-11T07:12:44.576Z] [LOG] TasksModule dependencies initialized
+[2026-09-11T07:12:44.599Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-11T07:12:44.598Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-11T07:12:44.599Z] [LOG] AuthController {/api/auth}:
+[2026-09-11T07:12:44.597Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-11T07:12:44.601Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-11T07:12:44.600Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-11T07:12:47.792Z] [LOG] Nest application successfully started
+[2026-09-11T07:13:28.842Z] [LOG] Starting Nest application...
+[2026-09-11T07:13:28.870Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-11T07:13:28.870Z] [LOG] PassportModule dependencies initialized
+[2026-09-11T07:13:28.886Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-11T07:13:28.886Z] [LOG] JwtModule dependencies initialized
+[2026-09-11T07:13:28.888Z] [LOG] AppModule dependencies initialized
+[2026-09-11T07:13:28.933Z] [LOG] AuthModule dependencies initialized
+[2026-09-11T07:13:28.933Z] [LOG] TasksModule dependencies initialized
+[2026-09-11T07:13:28.945Z] [LOG] TasksController {/api/tasks}:
+[2026-09-11T07:13:28.951Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-11T07:13:28.952Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-11T07:13:28.954Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-11T07:13:28.955Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-11T07:13:28.956Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-11T07:13:28.956Z] [LOG] AuthController {/api/auth}:
+[2026-09-11T07:13:28.957Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-11T07:13:28.957Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-11T07:13:31.142Z] [LOG] Nest application successfully started
+[2026-09-11T09:41:48.254Z] [LOG] Starting Nest application...
+[2026-09-11T09:41:48.286Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-11T09:41:48.287Z] [LOG] PassportModule dependencies initialized
+[2026-09-11T09:41:48.301Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-11T09:41:48.363Z] [LOG] AuthModule dependencies initialized
+[2026-09-11T09:41:48.303Z] [LOG] AppModule dependencies initialized
+[2026-09-11T09:41:48.364Z] [LOG] TasksModule dependencies initialized
+[2026-09-11T09:41:48.379Z] [LOG] TasksController {/api/tasks}:
+[2026-09-11T09:41:48.300Z] [LOG] JwtModule dependencies initialized
+[2026-09-11T09:41:48.387Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-11T09:41:48.391Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-11T09:41:48.392Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-11T09:41:48.394Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-11T09:41:48.397Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-11T09:41:48.396Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-11T09:41:48.389Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-11T09:41:48.394Z] [LOG] AuthController {/api/auth}:
+[2026-09-11T09:41:53.978Z] [LOG] Starting Nest application...
+[2026-09-11T09:41:54.012Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-11T09:41:54.024Z] [LOG] JwtModule dependencies initialized
+[2026-09-11T09:41:54.025Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-11T09:41:54.013Z] [LOG] PassportModule dependencies initialized
+[2026-09-11T09:41:54.027Z] [LOG] AppModule dependencies initialized
+[2026-09-11T09:41:54.090Z] [LOG] AuthModule dependencies initialized
+[2026-09-11T09:41:54.091Z] [LOG] TasksModule dependencies initialized
+[2026-09-11T09:41:54.109Z] [LOG] TasksController {/api/tasks}:
+[2026-09-11T09:41:54.116Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-11T09:41:54.118Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-11T09:41:54.120Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-11T09:41:54.122Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-11T09:41:54.123Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-11T09:41:54.124Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-11T09:41:54.123Z] [LOG] AuthController {/api/auth}:
+[2026-09-11T09:41:54.125Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-11T09:41:56.920Z] [LOG] Nest application successfully started
+[2026-09-12T05:16:48.500Z] [LOG] Starting Nest application...
+[2026-09-12T05:16:48.542Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-12T05:16:48.555Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-12T05:16:48.542Z] [LOG] PassportModule dependencies initialized
+[2026-09-12T05:16:48.558Z] [LOG] AppModule dependencies initialized
+[2026-09-12T05:16:48.624Z] [LOG] AuthModule dependencies initialized
+[2026-09-12T05:16:48.625Z] [LOG] TasksModule dependencies initialized
+[2026-09-12T05:16:48.638Z] [LOG] TasksController {/api/tasks}:
+[2026-09-12T05:16:48.647Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-12T05:16:48.555Z] [LOG] JwtModule dependencies initialized
+[2026-09-12T05:16:48.649Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-12T05:16:48.652Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-12T05:16:48.654Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-12T05:16:48.657Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-12T05:16:48.655Z] [LOG] AuthController {/api/auth}:
+[2026-09-12T05:16:48.657Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-12T05:16:48.655Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-12T05:16:51.529Z] [LOG] Nest application successfully started
+[2026-09-12T05:17:21.695Z] [LOG] Starting Nest application...
+[2026-09-12T05:17:21.733Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-12T05:17:21.745Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-12T05:17:21.733Z] [LOG] PassportModule dependencies initialized
+[2026-09-12T05:17:21.747Z] [LOG] AppModule dependencies initialized
+[2026-09-12T05:17:21.820Z] [LOG] TasksModule dependencies initialized
+[2026-09-12T05:17:21.819Z] [LOG] AuthModule dependencies initialized
+[2026-09-12T05:17:21.837Z] [LOG] TasksController {/api/tasks}:
+[2026-09-12T05:17:21.745Z] [LOG] JwtModule dependencies initialized
+[2026-09-12T05:17:21.847Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-12T05:17:21.849Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-12T05:17:21.851Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-12T05:17:21.853Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-12T05:17:21.853Z] [LOG] AuthController {/api/auth}:
+[2026-09-12T05:17:21.855Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-12T05:17:21.845Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-12T05:17:21.856Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-12T05:17:24.566Z] [LOG] Nest application successfully started
+[2026-09-14T09:39:02.093Z] [LOG] Starting Nest application...
+[2026-09-14T09:39:02.132Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-14T09:39:02.146Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-14T09:39:02.207Z] [LOG] AuthModule dependencies initialized
+[2026-09-14T09:39:02.132Z] [LOG] PassportModule dependencies initialized
+[2026-09-14T09:39:02.149Z] [LOG] AppModule dependencies initialized
+[2026-09-14T09:39:02.207Z] [LOG] TasksModule dependencies initialized
+[2026-09-14T09:39:02.224Z] [LOG] TasksController {/api/tasks}:
+[2026-09-14T09:39:02.235Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-14T09:39:02.239Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-14T09:39:02.240Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-14T09:39:02.146Z] [LOG] JwtModule dependencies initialized
+[2026-09-14T09:39:02.242Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-14T09:39:02.244Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-14T09:39:02.244Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-14T09:39:02.236Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-14T09:39:02.245Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-14T09:39:02.247Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-14T09:39:02.242Z] [LOG] AuthController {/api/auth}:
+[2026-09-14T09:39:05.548Z] [LOG] Nest application successfully started
+[2026-09-14T09:40:55.028Z] [LOG] Starting Nest application...
+[2026-09-14T09:40:55.065Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-14T09:40:55.066Z] [LOG] PassportModule dependencies initialized
+[2026-09-14T09:40:55.078Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-14T09:40:55.077Z] [LOG] JwtModule dependencies initialized
+[2026-09-14T09:40:55.081Z] [LOG] AppModule dependencies initialized
+[2026-09-14T09:40:55.157Z] [LOG] AuthModule dependencies initialized
+[2026-09-14T09:40:55.158Z] [LOG] TasksModule dependencies initialized
+[2026-09-14T09:40:55.172Z] [LOG] TasksController {/api/tasks}:
+[2026-09-14T09:40:55.180Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-14T09:40:55.182Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-14T09:40:55.184Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-14T09:40:55.186Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-14T09:40:55.187Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-14T09:40:55.187Z] [LOG] AuthController {/api/auth}:
+[2026-09-14T09:40:55.189Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-14T09:40:55.190Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-14T09:40:55.190Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-14T09:40:55.192Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-14T09:40:57.956Z] [LOG] Nest application successfully started
+[2026-09-14T16:26:08.995Z] [LOG] Starting Nest application...
+[2026-09-14T16:26:09.033Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-14T16:26:09.033Z] [LOG] PassportModule dependencies initialized
+[2026-09-14T16:26:09.054Z] [LOG] JwtModule dependencies initialized
+[2026-09-14T16:26:15.184Z] [LOG] Starting Nest application...
+[2026-09-14T16:26:15.217Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-14T16:26:15.237Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-14T16:26:15.217Z] [LOG] PassportModule dependencies initialized
+[2026-09-14T16:26:15.239Z] [LOG] AppModule dependencies initialized
+[2026-09-14T16:26:15.237Z] [LOG] JwtModule dependencies initialized
+[2026-09-14T16:26:15.307Z] [LOG] AuthModule dependencies initialized
+[2026-09-14T16:26:15.307Z] [LOG] TasksModule dependencies initialized
+[2026-09-14T16:26:15.324Z] [LOG] TasksController {/api/tasks}:
+[2026-09-14T16:26:15.333Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-14T16:26:15.335Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-14T16:26:15.338Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-14T16:26:15.340Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-14T16:26:15.341Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-14T16:26:15.342Z] [LOG] AuthController {/api/auth}:
+[2026-09-14T16:26:15.344Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-14T16:26:15.344Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-14T16:26:15.345Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-14T16:26:15.347Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-14T16:26:18.826Z] [LOG] Nest application successfully started
+[2026-09-14T16:26:57.266Z] [LOG] Starting Nest application...
+[2026-09-14T16:26:57.302Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-14T16:26:57.303Z] [LOG] PassportModule dependencies initialized
+[2026-09-14T16:26:57.315Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-14T16:26:57.318Z] [LOG] AppModule dependencies initialized
+[2026-09-14T16:26:57.315Z] [LOG] JwtModule dependencies initialized
+[2026-09-14T16:26:57.389Z] [LOG] AuthModule dependencies initialized
+[2026-09-14T16:26:57.389Z] [LOG] TasksModule dependencies initialized
+[2026-09-14T16:26:57.409Z] [LOG] TasksController {/api/tasks}:
+[2026-09-14T16:26:57.417Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-14T16:26:57.419Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-14T16:26:57.420Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-14T16:26:57.422Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-14T16:26:57.423Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-14T16:26:57.425Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-14T16:26:57.424Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-14T16:26:57.427Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-14T16:26:57.426Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-14T16:26:57.423Z] [LOG] AuthController {/api/auth}:
+[2026-09-14T16:27:01.514Z] [LOG] Nest application successfully started
+[2026-09-15T03:56:11.635Z] [LOG] Starting Nest application...
+[2026-09-15T03:56:11.669Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T03:56:11.682Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T03:56:11.670Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T03:56:11.682Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T03:56:11.684Z] [LOG] AppModule dependencies initialized
+[2026-09-15T03:56:11.738Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T03:56:11.758Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T03:56:11.751Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T03:56:11.737Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T03:56:11.760Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T03:56:11.761Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T03:56:11.763Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T03:56:11.764Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T03:56:11.766Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T03:56:11.767Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T03:56:11.766Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T03:56:11.768Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T03:56:11.764Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T03:56:17.456Z] [LOG] Starting Nest application...
+[2026-09-15T03:56:17.488Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T03:56:17.489Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T03:56:17.499Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T03:56:17.499Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T03:56:17.502Z] [LOG] AppModule dependencies initialized
+[2026-09-15T03:56:17.563Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T03:56:17.563Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T03:56:17.580Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T03:56:17.588Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T03:56:17.590Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T03:56:17.591Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T03:56:17.592Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T03:56:17.594Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T03:56:17.594Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T03:56:17.595Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T03:56:17.596Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T03:56:17.597Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T03:56:17.614Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T04:01:19.204Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T04:01:19.205Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T04:01:19.215Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T04:01:19.216Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T04:01:19.218Z] [LOG] AppModule dependencies initialized
+[2026-09-15T04:01:19.273Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T04:01:19.274Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T04:01:19.288Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T04:01:19.295Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T04:01:19.297Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T04:01:19.300Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T04:01:19.301Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T04:01:19.302Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T04:01:19.302Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T04:01:19.304Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T04:01:19.305Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T04:01:19.306Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T04:01:19.307Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T04:01:19.172Z] [LOG] Starting Nest application...
+[2026-09-15T04:01:23.134Z] [LOG] Nest application successfully started
+[2026-09-15T05:54:45.599Z] [LOG] Starting Nest application...
+[2026-09-15T05:54:45.632Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T05:54:45.647Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T05:54:45.632Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T05:54:45.705Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T05:54:45.647Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T05:54:45.649Z] [LOG] AppModule dependencies initialized
+[2026-09-15T05:54:45.728Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T05:54:45.721Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T05:54:45.706Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T05:54:45.734Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T05:54:45.732Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T05:54:45.735Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T05:54:45.735Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T05:54:45.730Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T05:54:45.741Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T05:54:45.744Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T05:54:45.743Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T05:54:45.742Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T05:54:51.484Z] [LOG] Starting Nest application...
+[2026-09-15T05:54:51.519Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T05:54:51.519Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T05:54:51.530Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T05:54:51.530Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T05:54:51.592Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T05:54:51.532Z] [LOG] AppModule dependencies initialized
+[2026-09-15T05:54:51.593Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T05:54:51.609Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T05:54:51.617Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T05:54:51.619Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T05:54:51.621Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T05:54:51.623Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T05:54:51.624Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T05:54:51.625Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T05:54:51.626Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T05:54:51.627Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T05:54:51.627Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T05:54:51.629Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T05:54:55.952Z] [LOG] Nest application successfully started
+[2026-09-15T06:43:37.793Z] [LOG] Starting Nest application...
+[2026-09-15T06:43:37.826Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T06:43:37.838Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T06:43:37.838Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T06:43:37.904Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T06:43:37.904Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T06:43:37.840Z] [LOG] AppModule dependencies initialized
+[2026-09-15T06:43:37.826Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T06:43:37.929Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T06:43:37.920Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T06:43:37.933Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T06:43:37.935Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T06:43:37.938Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T06:43:37.931Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T06:43:37.939Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T06:43:37.936Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T06:43:37.939Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T06:43:37.941Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T06:43:37.937Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T06:43:41.769Z] [LOG] Nest application successfully started
+[2026-09-15T06:50:56.794Z] [LOG] Starting Nest application...
+[2026-09-15T06:50:56.842Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T06:50:56.853Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T06:50:56.855Z] [LOG] AppModule dependencies initialized
+[2026-09-15T06:50:56.843Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T06:50:56.853Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T06:50:56.920Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T06:50:56.920Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T06:50:56.935Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T06:50:56.945Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T06:50:56.949Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T06:50:56.947Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T06:50:56.951Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T06:50:56.952Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T06:50:56.952Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T06:50:56.953Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T06:50:56.954Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T06:50:56.955Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T06:50:56.956Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T06:51:01.243Z] [LOG] Nest application successfully started
+[2026-09-15T06:57:56.062Z] [LOG] Starting Nest application...
+[2026-09-15T06:57:56.094Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T06:57:56.094Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T06:57:56.105Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T06:57:56.105Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T06:57:56.163Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T06:57:56.107Z] [LOG] AppModule dependencies initialized
+[2026-09-15T06:57:56.164Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T06:57:56.183Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T06:57:56.191Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T06:57:56.192Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T06:57:56.194Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T06:57:56.195Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T06:57:56.196Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T06:57:56.197Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T06:57:56.199Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T06:57:56.196Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T06:57:56.198Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T06:57:56.202Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T06:58:01.827Z] [LOG] Starting Nest application...
+[2026-09-15T06:58:01.867Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T06:58:01.868Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T06:58:01.879Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T06:58:01.879Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T06:58:01.881Z] [LOG] AppModule dependencies initialized
+[2026-09-15T06:58:01.935Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T06:58:01.936Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T06:58:01.953Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T06:58:01.961Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T06:58:01.963Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T06:58:01.966Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T06:58:01.967Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T06:58:01.969Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T06:58:01.970Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T06:58:01.971Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T06:58:01.971Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T06:58:01.973Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T06:58:01.969Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T06:58:06.119Z] [LOG] Nest application successfully started
+[2026-09-15T06:59:34.153Z] [LOG] Starting Nest application...
+[2026-09-15T06:59:34.186Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T06:59:34.186Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T06:59:34.197Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T06:59:34.254Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T06:59:34.200Z] [LOG] AppModule dependencies initialized
+[2026-09-15T06:59:34.255Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T06:59:34.197Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T06:59:34.278Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T06:59:34.271Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T06:59:34.280Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T06:59:34.282Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T06:59:34.283Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T06:59:34.284Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T06:59:34.287Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T06:59:34.286Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T06:59:34.287Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T06:59:34.289Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T06:59:34.284Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T06:59:37.168Z] [LOG] Nest application successfully started
+[2026-09-15T07:00:03.227Z] [LOG] Starting Nest application...
+[2026-09-15T07:00:03.259Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T07:00:03.259Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T07:00:03.270Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T07:00:03.270Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T07:00:03.272Z] [LOG] AppModule dependencies initialized
+[2026-09-15T07:00:03.324Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T07:00:03.325Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T07:00:03.338Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T07:00:03.346Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T07:00:03.347Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T07:00:03.349Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T07:00:03.350Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T07:00:03.351Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T07:00:03.351Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T07:00:03.353Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T07:00:03.353Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T07:00:03.354Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T07:00:03.356Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T07:00:06.849Z] [LOG] Nest application successfully started
+[2026-09-15T07:29:40.052Z] [LOG] Starting Nest application...
+[2026-09-15T07:29:40.086Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T07:29:40.098Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T07:29:40.087Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T07:29:40.098Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T07:29:40.100Z] [LOG] AppModule dependencies initialized
+[2026-09-15T07:29:40.161Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T07:29:40.162Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T07:29:40.176Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T07:29:40.183Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T07:29:40.185Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T07:29:40.186Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T07:29:40.188Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T07:29:40.189Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T07:29:40.190Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T07:29:40.191Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T07:29:40.192Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T07:29:40.191Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T07:29:40.193Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T07:50:34.754Z] [LOG] Starting Nest application...
+[2026-09-15T07:50:34.786Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T07:50:34.810Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T07:50:34.811Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T07:50:34.787Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T07:50:34.813Z] [LOG] AppModule dependencies initialized
+[2026-09-15T07:50:34.872Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T07:50:34.873Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T07:50:34.887Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T07:50:34.894Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T07:50:34.896Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T07:50:34.898Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T07:50:34.899Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T07:50:34.901Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T07:50:34.903Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T07:50:34.904Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T07:50:34.904Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T07:50:34.906Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T07:50:34.901Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T07:50:39.495Z] [LOG] Nest application successfully started
+[2026-09-15T09:02:31.556Z] [LOG] Starting Nest application...
+[2026-09-15T09:02:31.588Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T09:02:31.598Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T09:02:31.598Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T09:02:31.588Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T09:02:31.600Z] [LOG] AppModule dependencies initialized
+[2026-09-15T09:02:31.643Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T09:02:31.642Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T09:02:31.654Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T09:02:31.663Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T09:02:31.662Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T09:02:31.661Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T09:02:31.664Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T09:02:31.666Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T09:02:31.665Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T09:02:31.667Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T09:02:31.667Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T09:02:31.669Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T09:02:31.668Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T09:02:36.407Z] [LOG] Starting Nest application...
+[2026-09-15T09:02:36.435Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T09:02:36.444Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T09:02:36.444Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T09:02:36.435Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T09:02:36.445Z] [LOG] AppModule dependencies initialized
+[2026-09-15T09:02:36.488Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T09:02:36.488Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T09:02:36.500Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T09:02:36.506Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T09:02:36.508Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T09:02:36.509Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T09:02:36.510Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T09:02:36.511Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T09:02:36.512Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T09:02:36.513Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T09:02:36.513Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T09:02:36.511Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T09:02:36.514Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T09:02:39.846Z] [LOG] Nest application successfully started
+[2026-09-15T09:45:25.854Z] [LOG] Starting Nest application...
+[2026-09-15T09:45:25.888Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T09:45:25.898Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T09:45:25.888Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T09:45:25.898Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T09:45:25.901Z] [LOG] AppModule dependencies initialized
+[2026-09-15T09:45:25.956Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T09:45:25.956Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T09:45:25.971Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T09:45:25.978Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T09:45:25.980Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T09:45:25.983Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T09:45:25.984Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T09:45:25.985Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T09:45:25.985Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T09:45:25.986Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T09:45:25.987Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T09:45:25.988Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T09:45:25.989Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T09:45:30.114Z] [LOG] Nest application successfully started
+[2026-09-15T09:56:20.148Z] [LOG] Starting Nest application...
+[2026-09-15T09:56:20.181Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T09:56:20.192Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T09:56:20.192Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T09:56:20.181Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T09:56:20.195Z] [LOG] AppModule dependencies initialized
+[2026-09-15T09:56:20.247Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T09:56:20.248Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T09:56:20.275Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T09:56:20.264Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T09:56:20.274Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T09:56:20.277Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T09:56:20.278Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T09:56:20.280Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T09:56:20.280Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T09:56:20.281Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T09:56:20.285Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T09:56:20.283Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T09:56:20.282Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T09:56:23.483Z] [LOG] Nest application successfully started
+[2026-09-15T10:07:48.207Z] [LOG] Starting Nest application...
+[2026-09-15T10:07:48.240Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T10:07:48.240Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T10:07:48.252Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T10:07:48.252Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T10:07:48.255Z] [LOG] AppModule dependencies initialized
+[2026-09-15T10:07:48.319Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T10:07:48.320Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T10:07:48.336Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T10:07:48.346Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T10:07:48.348Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T10:07:48.350Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T10:07:48.351Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T10:07:48.354Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T10:07:48.355Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T10:07:48.353Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T10:07:48.356Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T10:07:48.356Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T10:07:48.358Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T10:07:54.356Z] [LOG] Starting Nest application...
+[2026-09-15T10:07:54.388Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T10:07:54.399Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T10:07:54.399Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T10:07:54.388Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T10:07:54.402Z] [LOG] AppModule dependencies initialized
+[2026-09-15T10:07:54.465Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T10:07:54.466Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T10:07:54.480Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T10:07:54.489Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T10:07:54.493Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T10:07:54.491Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T10:07:54.494Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T10:07:54.495Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T10:07:54.496Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T10:07:54.499Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T10:07:54.497Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T10:07:54.498Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T10:07:54.501Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T10:07:58.493Z] [LOG] Nest application successfully started
+[2026-09-15T10:37:54.584Z] [LOG] Starting Nest application...
+[2026-09-15T10:37:54.615Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T10:37:54.616Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T10:37:54.627Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T10:37:54.627Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T10:37:54.629Z] [LOG] AppModule dependencies initialized
+[2026-09-15T10:37:54.690Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T10:37:54.691Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T10:37:54.710Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T10:37:54.717Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T10:37:54.719Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T10:37:54.721Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T10:37:54.723Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T10:37:54.724Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T10:37:54.725Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T10:37:54.726Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T10:37:54.727Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T10:37:54.728Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T10:37:54.729Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T10:37:58.788Z] [LOG] Nest application successfully started
+[2026-09-15T10:53:29.004Z] [LOG] Starting Nest application...
+[2026-09-15T10:53:29.040Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-15T10:53:29.040Z] [LOG] PassportModule dependencies initialized
+[2026-09-15T10:53:29.051Z] [LOG] JwtModule dependencies initialized
+[2026-09-15T10:53:29.052Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-15T10:53:29.053Z] [LOG] AppModule dependencies initialized
+[2026-09-15T10:53:29.113Z] [LOG] AuthModule dependencies initialized
+[2026-09-15T10:53:29.114Z] [LOG] TasksModule dependencies initialized
+[2026-09-15T10:53:29.130Z] [LOG] TasksController {/api/tasks}:
+[2026-09-15T10:53:29.141Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-15T10:53:29.144Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-15T10:53:29.139Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-15T10:53:29.145Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-15T10:53:29.146Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-15T10:53:29.148Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-15T10:53:29.148Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-15T10:53:29.147Z] [LOG] AuthController {/api/auth}:
+[2026-09-15T10:53:29.149Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-15T10:53:29.151Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-15T10:53:32.888Z] [LOG] Nest application successfully started
+[2026-09-16T12:02:06.096Z] [LOG] Starting Nest application...
+[2026-09-16T12:02:06.145Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T12:02:06.145Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T12:02:06.159Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T12:02:06.159Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T12:02:06.227Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T12:02:06.227Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T12:02:06.161Z] [LOG] AppModule dependencies initialized
+[2026-09-16T12:02:06.252Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T12:02:06.254Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T12:02:06.256Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T12:02:06.259Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T12:02:06.243Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T12:02:06.258Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T12:02:06.261Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T12:02:06.263Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T12:02:06.260Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T12:02:06.264Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T12:02:06.265Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T12:02:09.852Z] [LOG] Nest application successfully started
+[2026-09-16T12:08:35.815Z] [LOG] Starting Nest application...
+[2026-09-16T12:08:35.863Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T12:08:35.877Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T12:08:35.877Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T12:08:35.879Z] [LOG] AppModule dependencies initialized
+[2026-09-16T12:08:35.863Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T12:08:35.951Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T12:08:35.952Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T12:08:35.970Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T12:08:35.979Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T12:08:35.980Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T12:08:35.983Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T12:08:35.985Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T12:08:35.986Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T12:08:35.987Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T12:08:36.007Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T12:08:36.012Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T12:08:36.013Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T12:08:36.015Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T12:08:38.875Z] [LOG] Nest application successfully started
+[2026-09-16T16:03:22.534Z] [LOG] Starting Nest application...
+[2026-09-16T16:03:22.564Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T16:03:22.564Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T16:03:22.576Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T16:03:22.576Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T16:03:22.622Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T16:03:22.623Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T16:03:22.644Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T16:03:22.578Z] [LOG] AppModule dependencies initialized
+[2026-09-16T16:03:22.647Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T16:03:22.635Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T16:03:22.645Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T16:03:22.649Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T16:03:22.650Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T16:03:22.649Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T16:03:22.651Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T16:03:22.651Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T16:03:22.652Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T16:03:22.648Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T16:03:28.488Z] [LOG] Starting Nest application...
+[2026-09-16T16:03:28.519Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T16:03:28.529Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T16:03:28.529Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T16:03:28.519Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T16:03:28.531Z] [LOG] AppModule dependencies initialized
+[2026-09-16T16:03:28.593Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T16:03:28.594Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T16:03:28.608Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T16:03:28.617Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T16:03:28.619Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T16:03:28.621Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T16:03:28.623Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T16:03:28.624Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T16:03:28.624Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T16:03:28.626Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T16:03:28.627Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T16:03:28.628Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T16:03:28.625Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T16:03:31.619Z] [LOG] Nest application successfully started
+[2026-09-16T16:21:37.310Z] [LOG] Starting Nest application...
+[2026-09-16T16:21:37.339Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T16:21:37.348Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T16:21:37.348Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T16:21:37.350Z] [LOG] AppModule dependencies initialized
+[2026-09-16T16:21:37.339Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T16:21:37.398Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T16:21:37.399Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T16:21:37.410Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T16:21:37.417Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T16:21:37.419Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T16:21:37.420Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T16:21:37.421Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T16:21:37.422Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T16:21:37.422Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T16:21:37.424Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T16:21:37.423Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T16:21:37.424Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T16:21:37.425Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T16:21:40.391Z] [LOG] Nest application successfully started
+[2026-09-16T16:22:30.906Z] [LOG] Starting Nest application...
+[2026-09-16T16:22:30.936Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-16T16:22:30.936Z] [LOG] PassportModule dependencies initialized
+[2026-09-16T16:22:30.946Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-16T16:22:30.946Z] [LOG] JwtModule dependencies initialized
+[2026-09-16T16:22:30.948Z] [LOG] AppModule dependencies initialized
+[2026-09-16T16:22:31.002Z] [LOG] AuthModule dependencies initialized
+[2026-09-16T16:22:31.003Z] [LOG] TasksModule dependencies initialized
+[2026-09-16T16:22:31.015Z] [LOG] TasksController {/api/tasks}:
+[2026-09-16T16:22:31.023Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-16T16:22:31.024Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-16T16:22:31.026Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-16T16:22:31.027Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-16T16:22:31.028Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-16T16:22:31.029Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-16T16:22:31.030Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-16T16:22:31.031Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-16T16:22:31.028Z] [LOG] AuthController {/api/auth}:
+[2026-09-16T16:22:31.032Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-16T16:22:33.628Z] [LOG] Nest application successfully started
+[2026-09-17T09:50:54.451Z] [LOG] Starting Nest application...
+[2026-09-17T09:50:54.482Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T09:50:54.493Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T09:50:54.493Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T09:50:54.483Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T09:50:54.496Z] [LOG] AppModule dependencies initialized
+[2026-09-17T09:50:54.557Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T09:50:54.557Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T09:50:54.574Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T09:50:54.584Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T09:50:54.586Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T09:50:54.587Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T09:50:54.582Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T09:50:54.588Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T09:50:54.590Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T09:50:54.588Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T09:50:54.592Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T09:50:54.593Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T09:50:54.591Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T09:51:58.067Z] [LOG] Starting Nest application...
+[2026-09-17T09:51:58.114Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T09:51:58.102Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T09:51:58.116Z] [LOG] AppModule dependencies initialized
+[2026-09-17T09:51:58.114Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T09:51:58.102Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T09:51:58.180Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T09:51:58.203Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T09:51:58.179Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T09:51:58.196Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T09:51:58.205Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T09:51:58.208Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T09:51:58.209Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T09:51:58.211Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T09:51:58.213Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T09:51:58.214Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T09:51:58.211Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T09:51:58.215Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T09:51:58.212Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T09:52:01.664Z] [LOG] Nest application successfully started
+[2026-09-17T10:10:46.597Z] [LOG] Starting Nest application...
+[2026-09-17T10:10:46.636Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T10:10:46.636Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T10:10:46.652Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T10:10:46.652Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T10:10:46.654Z] [LOG] AppModule dependencies initialized
+[2026-09-17T10:10:46.717Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T10:10:46.718Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T10:10:46.734Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T10:10:46.741Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T10:10:46.745Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T10:10:46.743Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T10:10:46.747Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T10:10:46.748Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T10:10:46.749Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T10:10:46.750Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T10:10:46.751Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T10:10:46.753Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T10:10:46.751Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T10:10:50.527Z] [LOG] Nest application successfully started
+[2026-09-17T10:18:01.411Z] [LOG] Starting Nest application...
+[2026-09-17T10:18:01.455Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T10:18:01.466Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T10:18:01.469Z] [LOG] AppModule dependencies initialized
+[2026-09-17T10:18:01.466Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T10:18:01.455Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T10:18:01.524Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T10:18:01.525Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T10:18:01.538Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T10:18:01.546Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T10:18:01.550Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T10:18:01.548Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T10:18:01.551Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T10:18:01.553Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T10:18:01.554Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T10:18:01.555Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T10:18:01.555Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T10:18:01.557Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T10:18:01.553Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T10:18:05.224Z] [LOG] Nest application successfully started
+[2026-09-17T10:18:16.329Z] [LOG] Starting Nest application...
+[2026-09-17T10:18:16.362Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T10:18:16.362Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T10:18:16.374Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T10:18:16.376Z] [LOG] AppModule dependencies initialized
+[2026-09-17T10:18:16.374Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T10:18:16.433Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T10:18:16.434Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T10:18:16.449Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T10:18:16.463Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T10:18:16.466Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T10:18:16.469Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T10:18:16.470Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T10:18:16.472Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T10:18:16.472Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T10:18:16.473Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T10:18:16.474Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T10:18:16.477Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T10:18:16.475Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T10:18:19.873Z] [LOG] Nest application successfully started
+[2026-09-17T10:19:21.621Z] [LOG] Starting Nest application...
+[2026-09-17T10:19:21.656Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-17T10:19:21.656Z] [LOG] PassportModule dependencies initialized
+[2026-09-17T10:19:21.667Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-17T10:19:21.667Z] [LOG] JwtModule dependencies initialized
+[2026-09-17T10:19:21.670Z] [LOG] AppModule dependencies initialized
+[2026-09-17T10:19:21.731Z] [LOG] AuthModule dependencies initialized
+[2026-09-17T10:19:21.731Z] [LOG] TasksModule dependencies initialized
+[2026-09-17T10:19:21.746Z] [LOG] TasksController {/api/tasks}:
+[2026-09-17T10:19:21.756Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-17T10:19:21.757Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-17T10:19:21.759Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-17T10:19:21.761Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-17T10:19:21.762Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-17T10:19:21.764Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-17T10:19:21.764Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-17T10:19:21.765Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-17T10:19:21.762Z] [LOG] AuthController {/api/auth}:
+[2026-09-17T10:19:21.767Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-17T10:19:24.292Z] [LOG] Nest application successfully started
+[2026-09-20T11:03:45.377Z] [LOG] Starting Nest application...
+[2026-09-20T11:03:45.415Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T11:03:45.415Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T11:03:45.426Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T11:03:45.426Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T11:03:45.430Z] [LOG] AppModule dependencies initialized
+[2026-09-20T11:03:45.492Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T11:03:45.492Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T11:03:45.516Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T11:03:45.514Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T11:03:45.518Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T11:03:45.519Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T11:03:45.520Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T11:03:45.522Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T11:03:45.506Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T11:03:45.523Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T11:03:45.521Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T11:03:45.524Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T11:03:45.526Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T11:03:45.527Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T11:03:45.528Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T11:03:49.778Z] [LOG] Nest application successfully started
+[2026-09-20T12:50:40.504Z] [LOG] Starting Nest application...
+[2026-09-20T12:50:40.545Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T12:50:40.559Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T12:50:40.565Z] [LOG] AppModule dependencies initialized
+[2026-09-20T12:50:40.546Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T12:50:40.632Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T12:50:40.654Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T12:50:40.669Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T12:50:40.559Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T12:50:40.632Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T12:50:40.674Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T12:50:40.677Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T12:50:40.672Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T12:50:40.678Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T12:50:40.677Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T12:50:40.679Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T12:50:40.681Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T12:50:40.682Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T12:50:40.676Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T12:50:40.680Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T12:50:40.683Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T12:50:43.790Z] [LOG] Nest application successfully started
+[2026-09-20T12:54:27.707Z] [LOG] Starting Nest application...
+[2026-09-20T12:54:27.740Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T12:54:27.755Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T12:54:27.755Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T12:54:27.740Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T12:54:27.758Z] [LOG] AppModule dependencies initialized
+[2026-09-20T12:54:27.816Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T12:54:27.817Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T12:54:27.838Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T12:54:27.840Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T12:54:27.842Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T12:54:27.844Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T12:54:27.845Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T12:54:27.846Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T12:54:27.831Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T12:54:27.845Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T12:54:27.847Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T12:54:27.848Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T12:54:27.851Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T12:54:27.851Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T12:54:27.850Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T12:54:30.093Z] [LOG] Nest application successfully started
+[2026-09-20T13:01:43.967Z] [LOG] Starting Nest application...
+[2026-09-20T13:01:44.003Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:01:44.014Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:01:44.003Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:01:44.013Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:01:44.018Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:01:44.075Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:01:44.075Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:01:44.093Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:01:44.103Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:01:44.105Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:01:44.107Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:01:44.108Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:01:44.109Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:01:44.113Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:01:44.110Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:01:44.112Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:01:44.113Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:01:44.117Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:01:44.116Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:01:44.115Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:02:15.403Z] [LOG] Starting Nest application...
+[2026-09-20T13:02:15.439Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:02:15.450Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:02:15.449Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:02:15.439Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:02:15.515Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:02:15.514Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:02:15.453Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:02:15.538Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:02:15.540Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:02:15.543Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:02:15.532Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:02:15.544Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:02:15.545Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:02:15.548Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:02:15.548Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:02:15.547Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:02:15.550Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:02:15.551Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:02:15.551Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:02:15.546Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:02:19.371Z] [LOG] Nest application successfully started
+[2026-09-20T13:02:44.285Z] [LOG] Starting Nest application...
+[2026-09-20T13:02:44.319Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:02:44.331Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:02:44.320Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:02:44.334Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:02:44.330Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:02:44.402Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:02:44.403Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:02:44.419Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:02:44.429Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:02:44.427Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:02:44.431Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:02:44.432Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:02:44.434Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:02:44.435Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:02:44.434Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:02:44.438Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:02:44.436Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:02:44.440Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:02:44.439Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:02:44.437Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:02:48.206Z] [LOG] Nest application successfully started
+[2026-09-20T13:04:17.238Z] [LOG] Starting Nest application...
+[2026-09-20T13:04:17.271Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:04:17.282Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:04:17.271Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:04:17.281Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:04:17.285Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:04:17.343Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:04:17.344Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:04:17.358Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:04:17.365Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:04:17.367Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:04:17.368Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:04:17.370Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:04:17.372Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:04:17.374Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:04:17.374Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:04:17.376Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:04:17.371Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:04:17.373Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:04:17.377Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:04:17.377Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:05:09.293Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:05:09.305Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:05:09.305Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:05:09.309Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:05:09.294Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:05:09.256Z] [LOG] Starting Nest application...
+[2026-09-20T13:05:09.371Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:05:09.371Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:05:09.385Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:05:09.393Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:05:09.395Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:05:09.398Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:05:09.400Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:05:09.401Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:05:09.404Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:05:09.405Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:05:09.401Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:05:09.406Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:05:09.408Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:05:09.409Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:05:09.403Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:05:14.140Z] [LOG] Nest application successfully started
+[2026-09-20T13:05:36.756Z] [LOG] Starting Nest application...
+[2026-09-20T13:05:36.801Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:05:36.791Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:05:36.802Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:05:36.791Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:05:36.807Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:05:36.867Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:05:36.868Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:05:36.883Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:05:36.890Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:05:36.892Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:05:36.894Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:05:36.896Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:05:36.899Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:05:36.897Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:05:36.900Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:05:36.901Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:05:36.902Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:05:36.904Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:05:36.898Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:05:36.905Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:05:39.656Z] [LOG] Nest application successfully started
+[2026-09-20T13:16:52.708Z] [LOG] Starting Nest application...
+[2026-09-20T13:16:52.768Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T13:16:52.769Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T13:16:52.792Z] [LOG] AppModule dependencies initialized
+[2026-09-20T13:16:52.787Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T13:16:52.788Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T13:16:52.867Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T13:16:52.867Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T13:16:52.883Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T13:16:52.890Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T13:16:52.892Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T13:16:52.894Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T13:16:52.896Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T13:16:52.898Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T13:16:52.898Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T13:16:52.899Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T13:16:52.900Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T13:16:52.901Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T13:16:52.903Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T13:16:52.904Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T13:16:52.905Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T13:16:56.242Z] [LOG] Nest application successfully started
+[2026-09-20T16:43:52.827Z] [LOG] Starting Nest application...
+[2026-09-20T16:43:52.858Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T16:43:52.858Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T16:43:52.868Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T16:43:52.871Z] [LOG] AppModule dependencies initialized
+[2026-09-20T16:43:52.920Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T16:43:52.934Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T16:43:52.920Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T16:43:52.940Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T16:43:52.868Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T16:43:52.942Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T16:43:52.945Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T16:43:52.946Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T16:43:52.947Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T16:43:52.946Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T16:43:52.948Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T16:43:52.949Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T16:43:52.948Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T16:43:52.951Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T16:43:52.944Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T16:43:52.950Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T16:43:55.918Z] [LOG] Nest application successfully started
+[2026-09-20T16:46:31.354Z] [LOG] Starting Nest application...
+[2026-09-20T16:46:31.384Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T16:46:31.385Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T16:46:31.394Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T16:46:31.394Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T16:46:31.397Z] [LOG] AppModule dependencies initialized
+[2026-09-20T16:46:31.448Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T16:46:31.449Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T16:46:31.461Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T16:46:31.468Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T16:46:31.469Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T16:46:31.470Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T16:46:31.471Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T16:46:31.472Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T16:46:31.474Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T16:46:31.474Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T16:46:31.473Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T16:46:31.476Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T16:46:31.476Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T16:46:31.477Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T16:46:31.473Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T16:46:33.884Z] [LOG] Nest application successfully started
+[2026-09-20T16:47:42.692Z] [LOG] Starting Nest application...
+[2026-09-20T16:47:42.723Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T16:47:42.732Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T16:47:42.735Z] [LOG] AppModule dependencies initialized
+[2026-09-20T16:47:42.723Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T16:47:42.731Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T16:47:42.787Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T16:47:42.788Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T16:47:42.800Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T16:47:42.806Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T16:47:42.808Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T16:47:42.810Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T16:47:42.811Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T16:47:42.812Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T16:47:42.814Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T16:47:42.814Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T16:47:42.812Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T16:47:42.813Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T16:47:42.817Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T16:47:42.816Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T16:47:42.817Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T16:47:45.223Z] [LOG] Nest application successfully started
+[2026-09-20T16:54:23.795Z] [LOG] Starting Nest application...
+[2026-09-20T16:54:23.829Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T16:54:23.839Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T16:54:23.839Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T16:54:23.843Z] [LOG] AppModule dependencies initialized
+[2026-09-20T16:54:23.829Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T16:54:23.901Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T16:54:23.902Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T16:54:23.919Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T16:54:23.929Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T16:54:23.931Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T16:54:23.933Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T16:54:23.934Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T16:54:23.935Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T16:54:23.936Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T16:54:23.937Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T16:54:23.938Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T16:54:23.938Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T16:54:23.940Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T16:54:23.943Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T16:54:23.942Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T16:54:27.681Z] [LOG] Nest application successfully started
+[2026-09-20T16:59:01.631Z] [LOG] Starting Nest application...
+[2026-09-20T16:59:01.672Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T16:59:01.684Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T16:59:01.672Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T16:59:01.684Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T16:59:01.687Z] [LOG] AppModule dependencies initialized
+[2026-09-20T16:59:01.749Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T16:59:01.750Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T16:59:01.763Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T16:59:01.772Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T16:59:01.774Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T16:59:01.776Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T16:59:01.777Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T16:59:01.778Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T16:59:01.780Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T16:59:01.782Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T16:59:01.784Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T16:59:01.781Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T16:59:01.779Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T16:59:01.787Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T16:59:01.786Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T16:59:05.031Z] [LOG] Nest application successfully started
+[2026-09-20T17:04:26.401Z] [LOG] Starting Nest application...
+[2026-09-20T17:04:26.434Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T17:04:26.446Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T17:04:26.450Z] [LOG] AppModule dependencies initialized
+[2026-09-20T17:04:26.435Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T17:04:26.505Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T17:04:26.446Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T17:04:26.506Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T17:04:26.520Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T17:04:26.527Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T17:04:26.529Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T17:04:26.531Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T17:04:26.532Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T17:04:26.533Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T17:04:26.535Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T17:04:26.534Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T17:04:26.537Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T17:04:26.536Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T17:04:26.538Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T17:04:26.539Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T17:04:26.540Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T17:04:29.724Z] [LOG] Nest application successfully started
+[2026-09-20T17:05:54.242Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T17:05:54.243Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T17:05:54.205Z] [LOG] Starting Nest application...
+[2026-09-20T17:05:54.258Z] [LOG] AppModule dependencies initialized
+[2026-09-20T17:05:54.254Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T17:05:54.254Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T17:05:54.317Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T17:05:54.316Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T17:05:54.333Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T17:05:54.340Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T17:05:54.341Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T17:05:54.343Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T17:05:54.344Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T17:05:54.346Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T17:05:54.348Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T17:05:54.349Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T17:05:54.350Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T17:05:54.345Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T17:05:54.351Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T17:05:54.352Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T17:05:54.347Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T17:05:58.632Z] [LOG] Nest application successfully started
+[2026-09-20T17:07:29.108Z] [LOG] Starting Nest application...
+[2026-09-20T17:07:29.143Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-20T17:07:29.154Z] [LOG] JwtModule dependencies initialized
+[2026-09-20T17:07:29.154Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-20T17:07:29.143Z] [LOG] PassportModule dependencies initialized
+[2026-09-20T17:07:29.158Z] [LOG] AppModule dependencies initialized
+[2026-09-20T17:07:29.225Z] [LOG] AuthModule dependencies initialized
+[2026-09-20T17:07:29.224Z] [LOG] TasksModule dependencies initialized
+[2026-09-20T17:07:29.253Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-20T17:07:29.251Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-20T17:07:29.242Z] [LOG] TasksController {/api/tasks}:
+[2026-09-20T17:07:29.255Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-20T17:07:29.256Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-20T17:07:29.258Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-20T17:07:29.258Z] [LOG] AuthController {/api/auth}:
+[2026-09-20T17:07:29.260Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-20T17:07:29.263Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-20T17:07:29.261Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-20T17:07:29.262Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-20T17:07:29.264Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-20T17:07:29.265Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-20T17:07:31.729Z] [LOG] Nest application successfully started
+[2026-09-21T02:26:06.650Z] [LOG] Starting Nest application...
+[2026-09-21T02:26:06.701Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T02:26:06.714Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T02:26:06.714Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T02:26:06.702Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T02:26:06.719Z] [LOG] AppModule dependencies initialized
+[2026-09-21T02:26:06.795Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T02:26:06.796Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T02:26:06.816Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T02:26:06.825Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T02:26:06.827Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T02:26:06.829Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T02:26:06.831Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T02:26:06.833Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T02:26:06.833Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T02:26:06.836Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T02:26:06.838Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T02:26:06.837Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T02:26:06.840Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T02:26:06.835Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T02:26:06.841Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T02:26:10.297Z] [LOG] Nest application successfully started
+[2026-09-21T04:18:32.850Z] [LOG] Starting Nest application...
+[2026-09-21T04:18:32.882Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T04:18:32.883Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T04:18:32.896Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T04:18:32.899Z] [LOG] AppModule dependencies initialized
+[2026-09-21T04:18:32.895Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T04:18:32.955Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T04:18:32.955Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T04:18:32.974Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T04:18:32.982Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T04:18:32.984Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T04:18:32.986Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T04:18:32.987Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T04:18:32.988Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T04:18:32.989Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T04:18:32.990Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T04:18:32.991Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T04:18:32.993Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T04:18:32.994Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T04:18:32.992Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T04:18:32.995Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T04:18:38.925Z] [LOG] Starting Nest application...
+[2026-09-21T04:18:38.958Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T04:18:38.969Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T04:18:38.968Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T04:18:38.958Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T04:18:38.972Z] [LOG] AppModule dependencies initialized
+[2026-09-21T04:18:39.047Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T04:18:39.047Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T04:18:39.065Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T04:18:39.074Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T04:18:39.076Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T04:18:39.078Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T04:18:39.079Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T04:18:39.080Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T04:18:39.080Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T04:18:39.085Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T04:18:39.081Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T04:18:39.082Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T04:18:39.087Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T04:18:39.086Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T04:18:39.083Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T04:20:55.823Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T04:20:55.835Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T04:20:55.823Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T04:20:55.836Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T04:20:55.839Z] [LOG] AppModule dependencies initialized
+[2026-09-21T04:20:55.781Z] [LOG] Starting Nest application...
+[2026-09-21T04:20:55.907Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T04:20:55.908Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T04:20:55.924Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T04:20:55.934Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T04:20:55.937Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T04:20:55.935Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T04:20:55.939Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T04:20:55.940Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T04:20:55.940Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T04:20:55.943Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T04:20:55.943Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T04:20:55.945Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T04:20:55.946Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T04:20:55.946Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T04:20:55.942Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T04:20:59.908Z] [LOG] Nest application successfully started
+[2026-09-21T04:21:35.033Z] [LOG] Starting Nest application...
+[2026-09-21T04:21:35.071Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T04:21:35.087Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T04:21:35.091Z] [LOG] AppModule dependencies initialized
+[2026-09-21T04:21:35.153Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T04:21:35.154Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T04:21:35.072Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T04:21:35.173Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T04:21:35.085Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T04:21:35.181Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T04:21:35.179Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T04:21:35.183Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T04:21:35.184Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T04:21:35.188Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T04:21:35.185Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T04:21:35.191Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T04:21:35.190Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T04:21:35.193Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T04:21:35.194Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T04:21:35.195Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T04:21:35.185Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T04:21:37.724Z] [LOG] Nest application successfully started
+[2026-09-21T05:07:50.786Z] [LOG] Starting Nest application...
+[2026-09-21T05:07:50.827Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:07:50.827Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:07:50.839Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:07:50.839Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:07:50.843Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:07:50.911Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:07:50.911Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:07:50.926Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:07:50.933Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:07:50.936Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:07:50.938Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:07:50.939Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:07:50.935Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:07:50.941Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:07:50.942Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:07:50.943Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:07:50.944Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:07:50.945Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:07:50.945Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:07:50.940Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:07:54.109Z] [LOG] Nest application successfully started
+[2026-09-21T05:24:29.180Z] [LOG] Starting Nest application...
+[2026-09-21T05:24:29.212Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:24:29.223Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:24:29.222Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:24:29.212Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:24:29.226Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:24:29.289Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:24:29.290Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:24:29.302Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:24:29.311Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:24:29.313Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:24:29.314Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:24:29.316Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:24:29.317Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:24:29.317Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:24:29.318Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:24:29.319Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:24:29.320Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:24:29.321Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:24:29.322Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:24:29.323Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:24:35.057Z] [LOG] Starting Nest application...
+[2026-09-21T05:24:35.091Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:24:35.102Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:24:35.091Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:24:35.101Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:24:35.105Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:24:35.164Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:24:35.164Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:24:35.192Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:24:35.182Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:24:35.194Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:24:35.195Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:24:35.196Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:24:35.197Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:24:35.199Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:24:35.200Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:24:35.198Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:24:35.201Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:24:35.204Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:24:35.202Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:24:35.203Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:24:38.322Z] [LOG] Nest application successfully started
+[2026-09-21T05:25:27.336Z] [LOG] Starting Nest application...
+[2026-09-21T05:25:27.372Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:25:27.373Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:25:27.384Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:25:27.384Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:25:27.388Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:25:27.448Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:25:27.449Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:25:27.463Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:25:27.470Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:25:27.471Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:25:27.473Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:25:27.474Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:25:27.476Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:25:27.476Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:25:27.478Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:25:27.479Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:25:27.479Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:25:27.480Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:25:27.482Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:25:27.482Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:25:29.954Z] [LOG] Nest application successfully started
+[2026-09-21T05:33:53.296Z] [LOG] Starting Nest application...
+[2026-09-21T05:33:53.328Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:33:53.339Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:33:53.329Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:33:53.340Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:33:53.343Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:33:53.409Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:33:53.409Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:33:53.424Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:33:53.432Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:33:53.434Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:33:53.435Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:33:53.437Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:33:53.439Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:33:53.440Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:33:53.438Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:33:53.441Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:33:53.436Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:33:53.443Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:33:53.444Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:33:53.442Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:33:58.066Z] [LOG] Nest application successfully started
+[2026-09-21T05:34:23.999Z] [LOG] Starting Nest application...
+[2026-09-21T05:34:24.034Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:34:24.034Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:34:24.044Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:34:24.044Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:34:24.048Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:34:24.114Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:34:24.115Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:34:24.131Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:34:24.142Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:34:24.145Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:34:24.147Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:34:24.149Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:34:24.150Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:34:24.150Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:34:24.152Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:34:24.153Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:34:24.153Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:34:24.156Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:34:24.158Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:34:24.159Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:34:27.265Z] [LOG] Nest application successfully started
+[2026-09-21T05:34:37.361Z] [LOG] Starting Nest application...
+[2026-09-21T05:34:37.399Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:34:37.409Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:34:37.476Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:34:37.410Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:34:37.414Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:34:37.477Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:34:37.399Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:34:37.490Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:34:37.498Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:34:37.503Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:34:37.501Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:34:37.504Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:34:37.507Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:34:37.507Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:34:37.506Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:34:37.508Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:34:37.512Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:34:37.505Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:34:37.513Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:34:37.511Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:34:40.861Z] [LOG] Nest application successfully started
+[2026-09-21T05:37:39.034Z] [LOG] Starting Nest application...
+[2026-09-21T05:37:39.074Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:37:39.085Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:37:39.074Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:37:39.085Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:37:39.089Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:37:39.152Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:37:39.153Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:37:39.175Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:37:39.182Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:37:39.184Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:37:39.186Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:37:39.187Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:37:39.188Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:37:39.190Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:37:39.189Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:37:39.191Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:37:39.188Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:37:39.192Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:37:39.195Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:37:39.194Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:49:18.609Z] [LOG] Starting Nest application...
+[2026-09-21T05:49:18.649Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T05:49:18.650Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T05:49:18.661Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T05:49:18.661Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T05:49:18.664Z] [LOG] AppModule dependencies initialized
+[2026-09-21T05:49:18.725Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T05:49:18.725Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T05:49:18.740Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T05:49:18.749Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T05:49:18.751Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T05:49:18.752Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T05:49:18.754Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T05:49:18.756Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T05:49:18.757Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T05:49:18.756Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T05:49:18.758Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T05:49:18.763Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T05:49:18.762Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T05:49:18.759Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T05:49:18.763Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T05:49:21.903Z] [LOG] Nest application successfully started
+[2026-09-21T13:12:41.836Z] [LOG] Starting Nest application...
+[2026-09-21T13:12:41.870Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:12:41.881Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:12:41.880Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:12:41.871Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:12:41.949Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:12:41.950Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:12:41.965Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:12:41.884Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:12:41.972Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:12:41.975Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:12:41.976Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:12:41.978Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:12:41.973Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:12:41.979Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:12:41.981Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:12:41.981Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:12:41.978Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:12:41.983Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:12:41.984Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:12:41.984Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:12:44.400Z] [LOG] Nest application successfully started
+[2026-09-21T13:16:10.230Z] [LOG] Starting Nest application...
+[2026-09-21T13:16:10.262Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:16:10.263Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:16:10.273Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:16:10.277Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:16:10.273Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:16:10.335Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:16:10.336Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:16:10.351Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:16:10.362Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:16:10.366Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:16:10.364Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:16:10.367Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:16:10.368Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:16:10.371Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:16:10.370Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:16:10.371Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:16:10.373Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:16:10.373Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:16:10.369Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:16:10.374Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:16:12.561Z] [LOG] Nest application successfully started
+[2026-09-21T13:17:56.260Z] [LOG] Starting Nest application...
+[2026-09-21T13:17:56.293Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:17:56.294Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:17:56.304Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:17:56.304Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:17:56.308Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:17:56.369Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:17:56.369Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:17:56.386Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:17:56.394Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:17:56.396Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:17:56.398Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:17:56.399Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:17:56.400Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:17:56.401Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:17:56.408Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:17:56.413Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:17:56.414Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:17:56.416Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:17:56.418Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:17:56.418Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:17:59.173Z] [LOG] Nest application successfully started
+[2026-09-21T13:29:01.012Z] [LOG] Starting Nest application...
+[2026-09-21T13:29:01.059Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:29:01.073Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:29:01.073Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:29:01.060Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:29:01.154Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:29:01.169Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:29:01.154Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:29:01.181Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:29:01.180Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:29:01.076Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:29:01.184Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:29:01.186Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:29:01.188Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:29:01.186Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:29:01.183Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:29:01.189Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:29:01.193Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:29:01.189Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:29:01.192Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:29:01.194Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:29:04.543Z] [LOG] Nest application successfully started
+[2026-09-21T13:40:22.428Z] [LOG] Starting Nest application...
+[2026-09-21T13:40:22.469Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:40:22.488Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:40:22.487Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:40:22.470Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:40:22.492Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:40:22.549Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:40:22.549Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:40:22.579Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:40:22.570Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:40:22.583Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:40:22.581Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:40:22.585Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:40:22.586Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:40:22.586Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:40:22.588Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:40:22.588Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:40:22.589Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:40:22.591Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:40:22.592Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:40:22.592Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:46:51.036Z] [LOG] Starting Nest application...
+[2026-09-21T13:46:51.074Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T13:46:51.088Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T13:46:51.075Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T13:46:51.093Z] [LOG] AppModule dependencies initialized
+[2026-09-21T13:46:51.088Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T13:46:51.210Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T13:46:51.210Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T13:46:51.232Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T13:46:51.240Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T13:46:51.242Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T13:46:51.243Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T13:46:51.244Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T13:46:51.246Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T13:46:51.246Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T13:46:51.248Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T13:46:51.247Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T13:46:51.251Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T13:46:51.248Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T13:46:51.252Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T13:46:51.250Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T13:46:53.802Z] [LOG] Nest application successfully started
+[2026-09-21T14:10:25.947Z] [LOG] Starting Nest application...
+[2026-09-21T14:10:25.978Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T14:10:25.979Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T14:10:25.992Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T14:10:26.056Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T14:10:25.995Z] [LOG] AppModule dependencies initialized
+[2026-09-21T14:10:26.057Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T14:10:25.991Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T14:10:26.081Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T14:10:26.084Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T14:10:26.082Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T14:10:26.071Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T14:10:26.085Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T14:10:26.087Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T14:10:26.090Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T14:10:26.089Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T14:10:26.090Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T14:10:26.093Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T14:10:26.092Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T14:10:26.088Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T14:10:26.093Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T14:11:48.757Z] [LOG] Starting Nest application...
+[2026-09-21T14:11:48.793Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T14:11:48.806Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T14:11:48.810Z] [LOG] AppModule dependencies initialized
+[2026-09-21T14:11:48.793Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T14:11:48.805Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T14:11:48.874Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T14:11:48.875Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T14:11:48.894Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T14:11:48.904Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T14:11:48.907Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T14:11:48.908Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T14:11:48.910Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T14:11:48.911Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T14:11:48.912Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T14:11:48.916Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T14:11:48.913Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T14:11:48.915Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T14:11:48.914Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T14:11:48.918Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T14:11:48.917Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T14:11:52.107Z] [LOG] Nest application successfully started
+[2026-09-21T14:15:11.748Z] [LOG] Starting Nest application...
+[2026-09-21T14:15:11.786Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T14:15:11.803Z] [LOG] AppModule dependencies initialized
+[2026-09-21T14:15:11.787Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T14:15:11.800Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T14:15:11.799Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T14:15:11.874Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T14:15:11.874Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T14:15:11.891Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T14:15:11.900Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T14:15:11.902Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T14:15:11.903Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T14:15:11.905Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T14:15:11.907Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T14:15:11.907Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T14:15:11.909Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T14:15:11.910Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T14:15:11.912Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T14:15:11.911Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T14:15:11.914Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T14:15:11.914Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T14:15:16.025Z] [LOG] Nest application successfully started
+[2026-09-21T16:17:41.574Z] [LOG] Starting Nest application...
+[2026-09-21T16:17:41.615Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T16:17:41.625Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T16:17:41.615Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T16:17:41.684Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T16:17:41.625Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T16:17:41.684Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T16:17:41.629Z] [LOG] AppModule dependencies initialized
+[2026-09-21T16:17:41.698Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T16:17:41.710Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T16:17:41.706Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T16:17:41.712Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T16:17:41.713Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T16:17:41.713Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T16:17:41.714Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T16:17:41.715Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T16:17:41.715Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T16:17:41.717Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T16:17:41.718Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T16:17:41.717Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T16:17:41.708Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T16:17:47.604Z] [LOG] Starting Nest application...
+[2026-09-21T16:17:47.643Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T16:17:47.654Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T16:17:47.643Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T16:17:47.654Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T16:17:47.658Z] [LOG] AppModule dependencies initialized
+[2026-09-21T16:17:47.722Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T16:17:47.722Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T16:17:47.737Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T16:17:47.746Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T16:17:47.748Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T16:17:47.749Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T16:17:47.750Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T16:17:47.752Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T16:17:47.751Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T16:17:47.753Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T16:17:47.754Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T16:17:47.756Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T16:17:47.757Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T16:17:47.759Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T16:17:47.760Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T16:17:50.733Z] [LOG] Nest application successfully started
+[2026-09-21T16:19:00.135Z] [LOG] Starting Nest application...
+[2026-09-21T16:19:00.166Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T16:19:00.176Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T16:19:00.166Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T16:19:00.176Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T16:19:00.179Z] [LOG] AppModule dependencies initialized
+[2026-09-21T16:19:00.229Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T16:19:00.230Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T16:19:00.247Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T16:19:00.256Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T16:19:00.257Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T16:19:00.259Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T16:19:00.260Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T16:19:00.261Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T16:19:00.261Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T16:19:00.262Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T16:19:00.263Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T16:19:00.264Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T16:19:00.266Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T16:19:00.265Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T16:19:00.267Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T16:19:02.596Z] [LOG] Nest application successfully started
+[2026-09-21T16:20:25.729Z] [LOG] Starting Nest application...
+[2026-09-21T16:20:25.760Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T16:20:25.771Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T16:20:25.771Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T16:20:25.761Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T16:20:25.823Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T16:20:25.824Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T16:20:25.774Z] [LOG] AppModule dependencies initialized
+[2026-09-21T16:20:25.845Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T16:20:25.846Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T16:20:25.848Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T16:20:25.838Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T16:20:25.849Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T16:20:25.850Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T16:20:25.850Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T16:20:25.851Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T16:20:25.852Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T16:20:25.853Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T16:20:25.854Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T16:20:25.855Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T16:20:25.855Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T16:20:28.139Z] [LOG] Nest application successfully started
+[2026-09-21T16:22:36.590Z] [LOG] Starting Nest application...
+[2026-09-21T16:22:36.621Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-21T16:22:36.622Z] [LOG] PassportModule dependencies initialized
+[2026-09-21T16:22:36.635Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-21T16:22:36.638Z] [LOG] AppModule dependencies initialized
+[2026-09-21T16:22:36.634Z] [LOG] JwtModule dependencies initialized
+[2026-09-21T16:22:36.696Z] [LOG] TasksModule dependencies initialized
+[2026-09-21T16:22:36.697Z] [LOG] AuthModule dependencies initialized
+[2026-09-21T16:22:36.710Z] [LOG] TasksController {/api/tasks}:
+[2026-09-21T16:22:36.718Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-21T16:22:36.720Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-21T16:22:36.721Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-21T16:22:36.722Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-21T16:22:36.723Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-21T16:22:36.724Z] [LOG] AuthController {/api/auth}:
+[2026-09-21T16:22:36.725Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-21T16:22:36.726Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-21T16:22:36.726Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-21T16:22:36.727Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-21T16:22:36.728Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-21T16:22:36.729Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-21T16:22:38.959Z] [LOG] Nest application successfully started
+[2026-09-22T11:17:21.189Z] [LOG] Starting Nest application...
+[2026-09-22T11:17:21.229Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-22T11:17:21.243Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-22T11:17:21.229Z] [LOG] PassportModule dependencies initialized
+[2026-09-22T11:17:21.242Z] [LOG] JwtModule dependencies initialized
+[2026-09-22T11:17:21.247Z] [LOG] AppModule dependencies initialized
+[2026-09-22T11:17:21.313Z] [LOG] AuthModule dependencies initialized
+[2026-09-22T11:17:21.328Z] [LOG] TasksController {/api/tasks}:
+[2026-09-22T11:17:21.337Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-22T11:17:21.313Z] [LOG] TasksModule dependencies initialized
+[2026-09-22T11:17:21.341Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-22T11:17:21.340Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-22T11:17:21.342Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-22T11:17:21.343Z] [LOG] AuthController {/api/auth}:
+[2026-09-22T11:17:21.345Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-22T11:17:21.338Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-22T11:17:21.346Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-22T11:17:21.346Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-22T11:17:21.347Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-22T11:17:21.348Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-22T11:17:21.350Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-22T11:17:24.686Z] [LOG] Nest application successfully started
+[2026-09-22T16:24:22.836Z] [LOG] Starting Nest application...
+[2026-09-22T16:24:22.872Z] [LOG] DatabaseModule dependencies initialized
+[2026-09-22T16:24:22.872Z] [LOG] PassportModule dependencies initialized
+[2026-09-22T16:24:23.237Z] [LOG] JwtModule dependencies initialized
+[2026-09-22T16:24:23.238Z] [LOG] ThrottlerModule dependencies initialized
+[2026-09-22T16:24:23.241Z] [LOG] AppModule dependencies initialized
+[2026-09-22T16:24:23.306Z] [LOG] AuthModule dependencies initialized
+[2026-09-22T16:24:23.305Z] [LOG] TasksModule dependencies initialized
+[2026-09-22T16:24:23.322Z] [LOG] TasksController {/api/tasks}:
+[2026-09-22T16:24:23.329Z] [LOG] Mapped {/api/tasks, POST} route
+[2026-09-22T16:24:23.333Z] [LOG] Mapped {/api/tasks/:id, GET} route
+[2026-09-22T16:24:23.334Z] [LOG] Mapped {/api/tasks/:id, PATCH} route
+[2026-09-22T16:24:23.331Z] [LOG] Mapped {/api/tasks, GET} route
+[2026-09-22T16:24:23.336Z] [LOG] Mapped {/api/tasks/:id, DELETE} route
+[2026-09-22T16:24:23.338Z] [LOG] Mapped {/api/auth/google, GET} route
+[2026-09-22T16:24:23.339Z] [LOG] Mapped {/api/auth/google/callback, GET} route
+[2026-09-22T16:24:23.336Z] [LOG] AuthController {/api/auth}:
+[2026-09-22T16:24:23.340Z] [LOG] Mapped {/api/auth/register, POST} route
+[2026-09-22T16:24:23.343Z] [LOG] Mapped {/api/auth/refresh, POST} route
+[2026-09-22T16:24:23.344Z] [LOG] Mapped {/api/auth/logout, POST} route
+[2026-09-22T16:24:23.342Z] [LOG] Mapped {/api/auth/login, POST} route
+[2026-09-22T16:24:28.333Z] [LOG] Nest application successfully started

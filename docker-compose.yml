@@ -1,0 +1,105 @@
+# Runs the database, migration task, API, and website together.
+services:
+
+  # Stores application data and reports when PostgreSQL is ready.
+  postgres:
+    image: postgres:17
+    container_name: todo-postgres
+
+    environment:
+      POSTGRES_DB: todo
+      POSTGRES_USER: todo
+      POSTGRES_PASSWORD: pass1234
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U todo -d todo"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+    #why healthcheck?
+    #Healthchecks ensure that the PostgreSQL service is fully initialized and ready to accept connections before other services attempt to use it.
+
+  # Applies schema migrations after PostgreSQL becomes healthy.
+  migrate:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: builder
+
+    environment:
+      DATABASE_URL: postgresql://todo:pass1234@postgres:5432/todo
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    command: ["npx", "prisma", "migrate", "deploy"]
+
+  # Serves the application API after migrations complete.
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    container_name: todo-backend
+
+    env_file:
+      - ./backend/.env
+      - ./backend/.env.docker-local
+
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3000
+
+      DATABASE_URL: postgresql://todo:pass1234@postgres:5432/todo
+
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+    ports:
+      - "3000:3000"
+
+    #for migrate, target towards builder, but why backend doesn't only target runtime. why?
+    # The `migrate` service uses the `builder` stage to run the migration commands, while the `backend` service uses the default stage(which is the runtime stage) to run the API server. This allows the migration to be executed in a separate container with the necessary build tools, while the API server runs in a more lightweight runtime environment
+
+
+  # Serves the built Next.js site and publishes its host port.
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:3000/api}
+
+    container_name: todo-frontend
+
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      HOSTNAME: 0.0.0.0
+
+    depends_on:
+      backend:
+        condition: service_started
+
+    ports:
+      - "3001:3001"
+
+    #is the arg NEXT_PUBLIC_API_URL necessary?
+    #The `NEXT_PUBLIC_API_URL` argument is used to configure the frontend application to know where to send API requests. It is necessary if the frontend needs to communicate with the backend service, especially when running in different environments (e.g., development, production).
+
+    #why environment has been defined under both dockerfile and docker-compose.yml?
+    #Environment variables can be defined in both the Dockerfile and docker-compose.yml for different purposes such as build-time configuration (Dockerfile) and runtime configuration (docker-compose.yml). The Dockerfile sets default values for the build process, while docker-compose.yml allows for overriding those values at runtime, providing flexibility for different deployment scenarios.
+
+volumes:
+  postgres_data:
+
+    # Keeps PostgreSQL data when its container is replaced, means that the data will persist even if the PostgreSQL container is removed or recreated.
