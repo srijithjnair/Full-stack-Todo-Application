@@ -37,6 +37,7 @@ async function bootstrap() {
     origin: FRONTEND_ORIGIN, // your frontend's actual origin
     credentials: true,
   });
+  app.getHttpAdapter().getInstance().set('trust proxy', 1);
   app.setGlobalPrefix('api');
   app.useGlobalFilters(new AllExceptionsFilter());
   app.use(express.json({ limit: '10kb' }));

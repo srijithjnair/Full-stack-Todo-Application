@@ -1,18 +1,30 @@
 # Runs the database, migration task, API, and website together.
 services:
 
+  nginx:
+    image: nginx:alpine
+    ports:
+    - "8080:80"
+    
+    volumes:
+    - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    
+    depends_on:
+      frontend: 
+        condition: service_started
+      backend:
+        condition: service_healthy
+  
   # Stores application data and reports when PostgreSQL is ready.
   postgres:
     image: postgres:17
+    restart: unless-stopped
     container_name: todo-postgres
 
     environment:
       POSTGRES_DB: todo
       POSTGRES_USER: todo
       POSTGRES_PASSWORD: pass1234
-
-    ports:
-      - "5432:5432"
 
     volumes:
       - postgres_data:/var/lib/postgresql/data
@@ -48,6 +60,7 @@ services:
       context: ./backend
       dockerfile: Dockerfile
 
+    restart: unless-stopped
     container_name: todo-backend
 
     env_file:
@@ -64,12 +77,12 @@ services:
       migrate:
         condition: service_completed_successfully
 
-    ports:
-      - "3000:3000"
-
-    #for migrate, target towards builder, but why backend doesn't only target runtime. why?
-    # The `migrate` service uses the `builder` stage to run the migration commands, while the `backend` service uses the default stage(which is the runtime stage) to run the API server. This allows the migration to be executed in a separate container with the necessary build tools, while the API server runs in a more lightweight runtime environment
-
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
 
   # Serves the built Next.js site and publishes its host port.
   frontend:
@@ -77,8 +90,9 @@ services:
       context: ./frontend
       dockerfile: Dockerfile
       args:
-        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:3000/api}
+        NEXT_PUBLIC_API_URL: /api
 
+    restart: unless-stopped
     container_name: todo-frontend
 
     environment:
@@ -88,16 +102,7 @@ services:
 
     depends_on:
       backend:
-        condition: service_started
-
-    ports:
-      - "3001:3001"
-
-    #is the arg NEXT_PUBLIC_API_URL necessary?
-    #The `NEXT_PUBLIC_API_URL` argument is used to configure the frontend application to know where to send API requests. It is necessary if the frontend needs to communicate with the backend service, especially when running in different environments (e.g., development, production).
-
-    #why environment has been defined under both dockerfile and docker-compose.yml?
-    #Environment variables can be defined in both the Dockerfile and docker-compose.yml for different purposes such as build-time configuration (Dockerfile) and runtime configuration (docker-compose.yml). The Dockerfile sets default values for the build process, while docker-compose.yml allows for overriding those values at runtime, providing flexibility for different deployment scenarios.
+        condition: service_healthy
 
 volumes:
   postgres_data:

@@ -6,6 +6,9 @@ WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
 
 COPY package.json package-lock.json ./
+
+#Installs dependencies, copies the Prisma schema and TypeScript source, generates the Prisma client, and compiles the application with npm run build.
+
 RUN npm ci
 
 COPY prisma ./prisma

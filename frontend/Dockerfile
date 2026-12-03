@@ -1,4 +1,3 @@
-# Build Next.js standalone output, then run that output in a clean stage.
 FROM node:20.19-bookworm-slim AS builder
 
 WORKDIR /app
@@ -8,6 +7,7 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
+#The `COPY . .` command copies all files and directories from the current directory on the host machine to the working directory (`/app`) in the Docker image. This includes the source code, configuration files, and any other necessary files for building the application.
 
 ARG NEXT_PUBLIC_API_URL
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
